@@ -143,7 +143,6 @@ Example milestone:
 - [Monitoring API Guide](/developer-resources/monitoring/)
 - [Data Sources](/knowledge-graph/data-sources-oauth2/) - Dashboard and API connector setup
 - [Analytics API](/knowledge-graph/analytics-api/) - product-specific implementation details
-- [Content Generation API Guide](/content-generation/api-guide/) - product-specific implementation details
 - [worai install](/worai/install/)
 - [worai configuration](/worai/configuration/)
 - [SAML Single Sign-On](/enterprise/saml-sso/)

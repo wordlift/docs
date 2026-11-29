@@ -475,8 +475,3 @@ Compare the Google AI Overview (standard search) with the Google AI Mode respons
 
 Need help? Contact our support team at [support@wordlift.io](mailto:support@wordlift.io)
 
-:::tip
-
-For tasks involving multiple entities, such as products, it is advisable to utilize the [Content Generation Tool](/content-generation/).
-
-:::

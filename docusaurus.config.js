@@ -136,10 +136,6 @@ const config = {
                             },
                             {label: "Smart Content / AI SEO Agent", to: "agent-wordlift"},
                             {
-                                label: "Smart Content / Content Generation",
-                                to: "content-generation",
-                            },
-                            {
                                 label: "Smart Content / AI & LLM Integrations",
                                 to: "llm-connectors/wordlift-reader",
                             },
@@ -414,14 +410,6 @@ const config = {
                     classification: {
                         specPath: "api/classification.yaml", // path or URL to the OpenAPI spec
                         outputDir: "docs/api/classification", // output directory for generated *.mdx and sidebar.js files
-                        sidebarOptions: {
-                            groupPathsBy: "tag", // generate a sidebar.js slice that groups operations by tag
-                            categoryLinkSource: "tag",
-                        },
-                    },
-                    "content-generation": {
-                        specPath: "api/content-generation.yaml", // path or URL to the OpenAPI spec
-                        outputDir: "docs/api/content-generation", // output directory for generated *.mdx and sidebar.js files
                         sidebarOptions: {
                             groupPathsBy: "tag", // generate a sidebar.js slice that groups operations by tag
                             categoryLinkSource: "tag",
