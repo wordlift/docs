@@ -81,7 +81,6 @@ Proper authorship markup contributes to your content's E-E-A-T signals by:
 - Supporting content trustworthiness
 - Enhancing structured data for better search visibility
 
-
 ## Next Steps
 
 Learn more about E-E-A-T and structured data:

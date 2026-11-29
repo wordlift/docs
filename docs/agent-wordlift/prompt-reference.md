@@ -474,4 +474,3 @@ Compare the Google AI Overview (standard search) with the Google AI Mode respons
 5. **Iterate**: Refine prompts based on results
 
 Need help? Contact our support team at [support@wordlift.io](mailto:support@wordlift.io)
-
