@@ -10,7 +10,7 @@ import TabItem from '@theme/TabItem';
 import ThemedImage from '@theme/ThemedImage';
 
 :::info Version Notice
-Latest Release: 3.20.26 (November 2026) — Updated the worai patch command page with how failed writes are reported, including which responses count as failures, which are retried, the summary line, and exit code 4.
+Latest Release: 3.20.27 (November 2026) — Removed the Content Generation guides and API reference: the Content Generation service is retired.
 :::
 
 # 👋 Welcome to WordLift
