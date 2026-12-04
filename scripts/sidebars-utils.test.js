@@ -7,7 +7,6 @@ const sidebarPaths = [
   "./docs/api/audit/sidebar",
   "./docs/api/classification/sidebar",
   "./docs/api/content-evaluations/sidebar",
-  "./docs/api/content-generation/sidebar",
   "./docs/api/events/sidebar",
   "./docs/api/fact-check/sidebar",
   "./docs/api/graphql/sidebar",

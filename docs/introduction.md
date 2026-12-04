@@ -59,7 +59,6 @@ Remember the LEGO® analogy? Here's what happens behind the scenes:
    - [Agent WordLift](/agent-wordlift) for AI SEO optimization
    - [MCP Integration](/agent-wordlift/integrations/#agent-wordlift-model-context-protocol-mcp-integration) to connect WordLift to Claude, ChatGPT, Copilot, or Gemini
    - [Agent WordLift Skill](/agent-wordlift/integrations/#agent-wordlift-claude-skill) for tool routing, SEO audits, workflow recipes, and a verified GraphQL reference in any MCP-capable assistant
-   - [Content Generation](/content-generation) for creating new content at scale
    - [AI & LLM Integrations](/llm-connectors/wordlift-reader) for building AI applications using LlamaIndex 🦙
 
 4. **Automate, Scale & Reporting** 🚀
