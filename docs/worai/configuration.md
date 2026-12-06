@@ -31,6 +31,7 @@ ingest_loader = "web_scrape_api"
 Notes:
 - Non-sync command auth resolves from SDK profiles (`profiles.<name>.api_key`) first, then `WORDLIFT_API_KEY`.
 - `WORAI_PROFILE` defaults the selected profile for commands that support profile-aware loading.
+- `${VAR}` placeholders in `worai.toml` resolve only for the selected profile (including what it inherits, e.g. from `_base`). Unset variables used only by other profiles are left as-is, so a CI job can export just the selected profile's key. A missing variable in the selected profile fails with the profile and variable name.
 - Command-specific OAuth/GSC/GA values are resolved from CLI flags and environment variables.
 - Logging level precedence:
   - `--log-level` (highest)
