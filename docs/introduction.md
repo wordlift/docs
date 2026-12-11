@@ -10,7 +10,7 @@ import TabItem from '@theme/TabItem';
 import ThemedImage from '@theme/ThemedImage';
 
 :::info Version Notice
-Latest Release: 3.20.26 (November 2026) — Updated the worai patch command page with how failed writes are reported, including which responses count as failures, which are retried, the summary line, and exit code 4.
+Latest Release: 3.20.27 (November 2026) — Removed the Content Generation guides and API reference: the Content Generation service is retired.
 :::
 
 # 👋 Welcome to WordLift
@@ -59,7 +59,6 @@ Remember the LEGO® analogy? Here's what happens behind the scenes:
    - [Agent WordLift](/agent-wordlift) for AI SEO optimization
    - [MCP Integration](/agent-wordlift/integrations/#agent-wordlift-model-context-protocol-mcp-integration) to connect WordLift to Claude, ChatGPT, Copilot, or Gemini
    - [Agent WordLift Skill](/agent-wordlift/integrations/#agent-wordlift-claude-skill) for tool routing, SEO audits, workflow recipes, and a verified GraphQL reference in any MCP-capable assistant
-   - [Content Generation](/content-generation) for creating new content at scale
    - [AI & LLM Integrations](/llm-connectors/wordlift-reader) for building AI applications using LlamaIndex 🦙
 
 4. **Automate, Scale & Reporting** 🚀
