@@ -474,9 +474,3 @@ Compare the Google AI Overview (standard search) with the Google AI Mode respons
 5. **Iterate.** Refine your prompts based on the results.
 
 Need help? Contact support at [support@wordlift.io](mailto:support@wordlift.io).
-
-:::tip
-
-For tasks that involve many entities, such as products, use [Content Generation](/platform/agent-wordlift/content-generation/).
-
-:::

@@ -71,9 +71,7 @@ Pick the strongest variant, edit it, and publish it on your product page.
 
 ## Scale to a catalog
 
-This workflow suits one product at a time. To produce descriptions across a catalog, use [Content Generation](/platform/agent-wordlift/content-generation/): log in to the dashboard and select **Content Generation** in the left menu.
-
-To structure your product data in your Knowledge Graph, see [Product Knowledge Graph](/platform/knowledge-graph/product-knowledge-graph/).
+This workflow handles one product at a time. To structure your product data in your Knowledge Graph first, see [Product Knowledge Graph](/platform/knowledge-graph/product-knowledge-graph/).
 
 ## Related
 

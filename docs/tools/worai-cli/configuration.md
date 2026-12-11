@@ -233,11 +233,12 @@ log_level = "debug"
 
 With this file, `worai --profile acme graph sync run` logs at `warning` (from `profiles._base`), and `worai --profile globex graph sync run` logs at `debug`.
 
-The command references show values such as `api_key = "${WORDLIFT_API_KEY}"` in `worai.toml`.
+### Environment variables in worai.toml
 
-:::warning[Review needed]
-TODO [SME]: confirm whether worai expands `${VAR}` environment variable references inside `worai.toml`.
-:::
+Values in `worai.toml` can reference environment variables, such as `api_key = "${WORDLIFT_API_KEY}"`. worai resolves `${VAR}` placeholders only for the selected profile, including what it inherits from `_base`:
+
+- A variable used only by another profile is ignored, so a CI job needs to export only the selected profile's key.
+- A variable missing from the selected profile stops the command with an error that names the profile and the variable.
 
 ## Related
 

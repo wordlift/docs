@@ -306,14 +306,6 @@ const config = {
                             categoryLinkSource: "tag",
                         },
                     },
-                    "content-generation": {
-                        specPath: "api/content-generation.yaml", // path or URL to the OpenAPI spec
-                        outputDir: "docs/apis-and-sdks/api-reference/content-generation", // output directory for generated *.mdx and sidebar.js files
-                        sidebarOptions: {
-                            groupPathsBy: "tag", // generate a sidebar.js slice that groups operations by tag
-                            categoryLinkSource: "tag",
-                        },
-                    },
                     // This API is deprecated.
                     // embeddings: {
                     //   specPath: "api/embeddings.yaml", // path or URL to the OpenAPI spec

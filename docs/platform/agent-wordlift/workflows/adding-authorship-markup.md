@@ -87,12 +87,6 @@ Proper authorship markup contributes to your content's E-E-A-T signals by:
 - Supporting content trustworthiness
 - Enhancing structured data for better search visibility
 
-:::tip
-
-For scaled content operations, consider using [Content Generation](/platform/agent-wordlift/content-generation/) in conjunction with authorship markup to maintain consistent author attribution across your website.
-
-:::
-
 ## Next steps
 
 Learn more about E-E-A-T and structured data on the WordLift blog:

@@ -165,11 +165,6 @@ const sidebars = {
           agentWordLiftWorkflows
         ),
         "platform/agent-wordlift/prompt-library",
-        section(
-          "Content Generation",
-          "platform/agent-wordlift/content-generation/index",
-          ["platform/agent-wordlift/content-generation/api-guide"]
-        ),
         "platform/agent-wordlift/integrations",
         "platform/agent-wordlift/data-privacy",
         "platform/agent-wordlift/faq",
@@ -289,7 +284,6 @@ const sidebars = {
         ["Audit", "audit"],
         ["Analysis", "analysis"],
         ["Classification", "classification"],
-        ["Content Generation", "content-generation"],
         ["Content Evaluations", "content-evaluations"],
         ["Fact Check", "fact-check"],
         ["GraphQL", "graphql"],

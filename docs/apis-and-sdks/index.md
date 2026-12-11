@@ -57,8 +57,8 @@ TODO [SME]: confirm that "WordLift key", "Graph Key" and "API key" name the same
 
 ### Other authentication methods {#other-authentication-methods}
 
-- **OAuth2.** The Manager and Content Generation APIs also accept OAuth2 with the authorization code flow. The authorization URL is `https://s.wordlift.io/oauth/authorize/` and the token URL is `https://s.wordlift.io/oauth/token/`. The Manager API also lists Basic authentication.
-- **Bearer tokens.** Some product APIs, such as Content Generation and Monitoring, take `Authorization: Bearer <token>`. Each API's guide states which methods it accepts.
+- **OAuth2.** The Manager API also accepts OAuth2 with the authorization code flow. The authorization URL is `https://s.wordlift.io/oauth/authorize/` and the token URL is `https://s.wordlift.io/oauth/token/`. It also lists Basic authentication.
+- **Bearer tokens.** Some product APIs, such as Monitoring, take `Authorization: Bearer <token>`. Each API's guide states which methods it accepts.
 
 :::warning[Review needed]
 TODO [SME]: confirm whether the Data API needs a key; its examples send none and the out-of-band cache guide says not to forward authorization headers.

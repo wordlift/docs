@@ -24,7 +24,7 @@ WordLift has two plans, Business+ and Enterprise, and Enterprise includes everyt
 | **Publishing and content** | | | |
 | Schema markup and structured data publishing | <Yes /> | <Yes /> | [Schema publishing](/platform/knowledge-graph/schema-publishing/) |
 | WordLift Cloud | <Yes /> | <Yes /> | [Install WordLift Cloud](/platform/knowledge-graph/schema-publishing/wordlift-cloud/) |
-| AI content creation | <Yes /> | <Yes /> | [Content generation](/platform/agent-wordlift/content-generation/) |
+| AI content creation | <Yes /> | <Yes /> | [Agent WordLift content tools](/platform/agent-wordlift/tool-families/#content-generation) |
 | **Visibility** | | | |
 | Monitor <Tag type="early-access" /> | <Yes /> | <Yes /> | [Monitor](/platform/monitor/) |
 | **APIs and tooling** | | | |

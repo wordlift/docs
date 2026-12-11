@@ -102,7 +102,7 @@ Typical capabilities include claim detection, fact-checking, citation gap detect
 
 Tools for generating and expanding content with search signals, entities and Knowledge Graph context.
 
-Typical capabilities include content expansion, content creation, meta title and description generation, product descriptions, product highlights, FAQ generation, social posts, content buckets, newsletters and multi-platform content adaptation. For content at scale from your Knowledge Graph, see [Content Generation](/platform/agent-wordlift/content-generation/).
+Typical capabilities include content expansion, content creation, meta title and description generation, product descriptions, product highlights, FAQ generation, social posts, content buckets, newsletters and multi-platform content adaptation.
 
 ### Local SEO
 

@@ -52,9 +52,6 @@ Generate product content at scale from your enriched catalog.
   <Card title="Create product descriptions from keyword insights" href="/platform/agent-wordlift/workflows/create-product-description/">
     Draft keyword-informed product descriptions in your language and brand tone, then review them before you publish.
   </Card>
-  <Card title="Content Generation" href="/platform/agent-wordlift/content-generation/">
-    Generate content at scale from the data in your Knowledge Graph.
-  </Card>
 </Cards>
 
 ## Expand

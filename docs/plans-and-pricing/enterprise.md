@@ -148,7 +148,6 @@ Example milestone:
 - [Monitoring API Guide](/apis-and-sdks/monitoring/)
 - [Data Sources](/platform/data-sources/oauth2/) - Dashboard and API connector setup
 - [Analytics API](/apis-and-sdks/analytics-api/) - product-specific implementation details
-- [Content Generation API Guide](/platform/agent-wordlift/content-generation/api-guide/) - product-specific implementation details
 - [worai install](/tools/worai-cli/install/)
 - [worai configuration](/tools/worai-cli/configuration/)
 - [SAML single sign-on](/plans-and-pricing/sso-saml/)

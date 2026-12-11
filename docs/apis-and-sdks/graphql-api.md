@@ -38,5 +38,4 @@ The full guide lives with the Knowledge Graph, in [Query the Knowledge Graph](/p
 
 - **[WordLift Reader](/apis-and-sdks/llm-connectors/wordlift-reader/).** Loads GraphQL results into LlamaIndex applications.
 - **[Zapier](/integrations/zapier/) and [Power Automate](/integrations/power-automate/).** Run GraphQL queries inside your automations.
-- **[Content Generation API](/platform/agent-wordlift/content-generation/api-guide/#graphql-presets).** Uses GraphQL presets, sample queries for common content scenarios.
 - **[worai CLI](/tools/worai-cli/install/).** Commands such as `dedupe` query `https://api.wordlift.io/graphql` by default.

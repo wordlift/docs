@@ -153,11 +153,11 @@
   },
   {
     "from": "/content-generation/",
-    "to": "/platform/agent-wordlift/content-generation/"
+    "to": "/whats-new/"
   },
   {
     "from": "/content-generation/api-guide/",
-    "to": "/platform/agent-wordlift/content-generation/api-guide/"
+    "to": "/whats-new/"
   },
   {
     "from": "/developer-resources/ip-user-agent-whitelist/",

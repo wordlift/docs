@@ -1,7 +1,7 @@
 ---
 title: "What's new"
 description: "The WordLift product release feed: dated entries for platform, Agent WordLift, API, SDK and tool changes and deprecations, with links to the updated docs."
-last_updated: 2026-10-27
+last_updated: 2026-12-11
 ---
 
 # What's new
@@ -40,6 +40,38 @@ For releases of the classic WordPress plugin, which is supported for existing in
 :::warning[Review needed]
 TODO [SME]: confirm each release month below (they come from documentation dates) and how far back the seed entries should go at cutover.
 :::
+
+### December 2026: worai profile placeholders
+
+**Type:** Tool
+
+worai now resolves `${VAR}` placeholders in `worai.toml` only for the selected profile and what it inherits. A variable used only by another profile is ignored, so a CI job needs to export only the selected profile's key. A variable missing from the selected profile stops the command with an error that names the profile and the variable.
+
+**Who is affected:** teams that run worai in CI with more than one profile in the same `worai.toml`.
+
+See [worai configuration](/tools/worai-cli/configuration/#environment-variables-in-woraitoml).
+
+### November 2026: Content Generation retired
+
+**Type:** Deprecation
+
+The Content Generation service is retired. Its guides and API reference are no longer part of these docs.
+
+:::warning[Review needed]
+TODO [SME]: confirm the retirement date and name the replacement for teams that generated content at scale, if there is one.
+:::
+
+**Who is affected:** teams that used Content Generation projects in the Dashboard or called the Content Generation API.
+
+### November 2026: worai patch failure reporting
+
+**Type:** Tool
+
+`worai patch` now reports each failed write with the subject and the reason, retries only transport errors and 5xx responses, prints a summary line and exits with code `4` when any write fails. `worai link-groups --apply --dry-run` no longer needs an API key and hides the key in the commands it prints.
+
+**Who is affected:** anyone who scripts `worai patch` or `worai link-groups` and checks exit codes.
+
+See [worai patch](/tools/worai-cli/commands/patch/) and [worai link-groups](/tools/worai-cli/commands/link-groups/).
 
 ### October 2026: Resolve API
 

@@ -342,7 +342,7 @@
   },
   {
    "route": "/content-generation/api-guide*",
-   "redirect": "/platform/agent-wordlift/content-generation/api-guide/",
+   "redirect": "/whats-new/",
    "statusCode": 301
   },
   {
@@ -542,7 +542,7 @@
   },
   {
    "route": "/content-generation*",
-   "redirect": "/platform/agent-wordlift/content-generation/",
+   "redirect": "/whats-new/",
    "statusCode": 301
   },
   {

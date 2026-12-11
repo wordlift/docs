@@ -10,7 +10,7 @@ last_updated: 2026-10-27
 The WordLift Dashboard at [my.wordlift.io](https://my.wordlift.io) is where you sign in, choose a Knowledge Graph and reach WordLift's tools and settings. Installing WordLift Cloud on your website is a separate onboarding step: see [Install WordLift Cloud](/platform/knowledge-graph/schema-publishing/wordlift-cloud/).
 
 :::warning[Review needed]
-TODO [SME]: confirm the current Dashboard navigation labels (home, websites or graphs list, Data Sources, + Add Merchant, Content Generation, Monitor, settings) and replace the screenshots below if the UI has changed.
+TODO [SME]: confirm the current Dashboard navigation labels (home, websites or graphs list, Data Sources, + Add Merchant, Monitor, settings) and replace the screenshots below if the UI has changed.
 :::
 
 ## Sign in
@@ -43,7 +43,6 @@ After you sign in, select the account or Knowledge Graph you want to work on. Mo
 - **Find your WordLift Key.** Your available keys appear on the Dashboard home page. To find the key for a specific website, scroll through the list of websites. You use the key for the APIs (`Authorization: Key ...`), the MCP Server, the Agent WordLift Settings panel, Zapier and Power Automate. Store it in an approved secret manager and never put it in client-side code.
 - **Connect Data Sources.** Open **Data Sources** to authorize Google Search Console, Google Analytics and other OAuth2 sources, check their status, configure them or disconnect them. You never see raw provider tokens. See [Data Sources](/platform/data-sources/).
 - **Set up a Product Knowledge Graph.** Select **+ Add Merchant** in the left navigation and follow the wizard to import a Google Merchant Center feed. Start and monitor import synchronization from the Dashboard. See [Product Knowledge Graph](/platform/knowledge-graph/product-knowledge-graph/).
-- **Generate content at scale.** Select **Content Generation** in the left navigation, then **New project** to open the step-by-step wizard. See [Content Generation](/platform/agent-wordlift/content-generation/).
 - **Check your site's readiness (Early Access).** Select **Monitor** in the sidebar to see AI readiness, bot readiness and structured data quality for the selected graph. See [Monitor](/platform/monitor/).
 
 ![Connected Data Sources in the WordLift Dashboard](./data-sources/images/data-sources-dashboard-connected.png)

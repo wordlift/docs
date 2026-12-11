@@ -74,9 +74,6 @@ Put Agent WordLift to work on everyday SEO and content jobs. Agent WordLift is i
   <Card title="Workflows" href="/platform/agent-wordlift/workflows/">
     Pick a ready-made workflow for a specific SEO or content task.
   </Card>
-  <Card title="Content Generation" href="/platform/agent-wordlift/content-generation/">
-    Generate content from the data in your Knowledge Graph.
-  </Card>
 </Cards>
 
 ## Expand
