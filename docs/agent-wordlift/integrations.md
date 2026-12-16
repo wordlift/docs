@@ -40,12 +40,12 @@ Watch how Claude, integrated with WordLift via Model Context Protocol, analyzes 
 ### Setup Instructions
 
 **For Claude:**
-1. Navigate to Settings in Claude
-2. Scroll to Integrations at the bottom and click Add more
-3. In the prompt, enter:
-   - Integration name: WordLift
-   - Integration URL: https://mcp.wordlift.io/streamable-http
-4. Make sure to enable the tools in any new chats
+1. In Claude, click **Plugins** in the left sidebar
+2. Click **Add** (top right), then **Add custom connector**
+3. Enter the URL `https://mcp.wordlift.io/streamable-http` and the name **WordLift**, then click **Add**
+4. Connect, then make sure the WordLift tools are enabled in any new chats
+
+If **Add custom connector** is greyed out, your Claude organization's owner needs to add the connector under **Organization settings → Connectors**.
 
 **For Cursor:**
 1. Press CTRL/CMD+Shift+J to open Cursor Settings
