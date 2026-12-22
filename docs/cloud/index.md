@@ -30,6 +30,18 @@ Place the launcher in the `<head>` of every page you want to annotate:
 
 Keep it near the top of `<head>` so it loads early; `async` ensures it does not block rendering.
 
+## No user action required
+
+:::warning
+`bootstrap.js` must run as soon as the page loads. Don't make it wait for cookie consent, a click, a scroll, a mouse move or any other user action.
+
+Search engines and AI crawlers don't accept cookie banners or interact with the page. If the script waits for the visitor, it never runs for them, and they never see your structured data.
+:::
+
+Some tools hold scripts back until the visitor interacts or gives consent: for example, the "delay JavaScript" options of performance plugins such as WP Rocket, or consent managers that block scripts until the cookie banner is accepted. If your site uses one, exclude `bootstrap.js` from it.
+
+`bootstrap.js` doesn't use cookies, so it doesn't need consent; see [Should bootstrap.js be placed behind cookie consent?](#4-should-bootstrapjs-be-placed-behind-cookie-consent).
+
 ## Content Security Policy
 
 If your website uses a Content Security Policy (CSP), allow both the WordLift Cloud script and the WordLift API endpoint.
@@ -113,6 +125,8 @@ The `bootstrap.js` script does not use cookies or similar client-side tracking t
 No. The WordLift Cloud script must load on page view so WordLift can inject `schema.org` JSON-LD and Google can parse the structured data.
 
 It is also not necessary to gate it behind cookie consent because `bootstrap.js` does not use cookies or similar client-side tracking technologies and does not store information in the visitor's browser.
+
+The same goes for any other user action, such as a click, a scroll or a mouse move; see [No user action required](#no-user-action-required).
 
 For sites that prefer not to rely on client-side injection, WordLift also supports [server-side JSON-LD injection through the Data API](../knowledge-graph/data-api.md#server-side-rendering).
 
@@ -230,6 +244,7 @@ If you are moving an existing client-side implementation to server-side renderin
 - Language mismatch: set the correct `lang` on `<html>`; the launcher derives `__wl_lang` from it.
 - Script or API request blocked: check the [Content Security Policy](#content-security-policy) configuration and ad blockers that might block WordLift Cloud.
 - `bootstrap.js` must be in `<head>` directly; other loaders can delay markup so Google misses it.
+- Script installed but structured data missing for search engines: make sure `bootstrap.js` doesn't wait for cookie consent or a user interaction; see [No user action required](#no-user-action-required).
 - Google Tag Manager is the only supported alternative loader (see [GTM setup](./google-tag-manager.md)).
 
 ## Need help?
