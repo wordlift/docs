@@ -6,6 +6,10 @@ sidebar_position: 10
 
 Set up a Custom HTML tag in Google Tag Manager to load `bootstrap.js` on every page view.
 
+:::warning
+The tag must fire on every page view without waiting for any user action. Don't make it depend on cookie consent, whether through the tag's consent settings or your consent manager, or on triggers such as clicks or scrolls. The same applies to the Google Tag Manager container itself: if a plugin delays it until the visitor interacts, `bootstrap.js` is delayed too. See [No user action required](./index.md#no-user-action-required).
+:::
+
 ## Prerequisites
 
 - You have a Google Tag Manager account.
@@ -67,7 +71,7 @@ You should see **Tag Type: Custom HTML** with an **HTML** code box.
 
 1. In the top right of the workspace, click **Preview**.
 2. Enter your site URL and start the preview session.
-3. In Tag Assistant, navigate a few pages and confirm the Custom HTML tag fires on **Page View** events.
+3. In Tag Assistant, navigate a few pages and confirm the Custom HTML tag fires on **Page View** events, even before you accept the cookie banner.
 4. If everything looks correct, return to Google Tag Manager and click **Submit**.
 5. Add a version name/description if desired, then click **Publish**.
 

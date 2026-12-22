@@ -36,7 +36,8 @@ Use the WordLift Cloud plugin to:
 ## Settings behavior
 
 - `bootstrap.js` loading:
-  - `https://cloud.wordlift.io/app/bootstrap.js` is injected on frontend pages (subject to plugin consent gate/filter).
+  - `https://cloud.wordlift.io/app/bootstrap.js` is injected on all frontend pages. The `wordlift_cloud_has_bootstrap_consent` filter can turn this off and defaults to `true`; don't connect it to a cookie banner or consent check.
+  - `bootstrap.js` must run without waiting for consent or any user action; if a performance plugin delays JavaScript until the visitor interacts (such as WP Rocket's "Delay JavaScript execution"), exclude `bootstrap.js` from it. See [No user action required](./index.md#no-user-action-required).
   - if your site uses CSP, allow the WordLift Cloud script and API endpoint; see [Content Security Policy](./index.md#content-security-policy).
 - **Enable FAQ rendering**:
   - disabled by default.
