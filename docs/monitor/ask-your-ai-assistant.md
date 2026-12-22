@@ -1,15 +1,15 @@
 ---
 title: Ask your AI assistant about Monitor
-description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, and decide which segments and structured data gaps to fix first.
+description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, decide which segments and structured data gaps to fix first, and create or change segments in plain language.
 sidebar_position: 4
-last_updated: 2026-10-26
+last_updated: 2026-12-22
 ---
 
 # Ask your AI assistant about Monitor
 
 Ask your AI assistant about your Monitor results instead of reading them in the dashboard. Assistants such as Claude and ChatGPT connect through the WordLift Model Context Protocol (MCP) Server. They read the same bot readiness and semantic data quality results you see in **Monitor** > **Status**, and answer in plain language.
 
-Use it to get a quick summary of your site, compare segments, or decide which fixes to make first.
+Use it to get a quick summary of your site, compare segments, decide which fixes to make first, or create and change your segments.
 
 ## Prerequisites
 
@@ -38,6 +38,28 @@ If your Knowledge Graph is also connected to Google Search Console, the assistan
 
 Ask follow-up questions in the same chat to narrow down a segment or a rule. You can also ask the assistant to turn the answer into an action plan for your team.
 
+## Create and change segments
+
+Ask the assistant to set up your segments instead of editing them in **Monitor** > **Segments**. For what a segment is and how it matches pages, see [Define segments and expectations](./define-segments-and-expectations.md).
+
+1. Ask for the change, for example:
+   - "Which segments do I have in Monitor?"
+   - "Create a Blog segment with every page under /blog, and /blog itself."
+   - "Add the page /about to the Blog segment."
+   - "Rename the Blog segment to Articles."
+   - "Delete the Articles segment."
+2. Read the answer. The assistant reports the segment as Monitor saved it, with its glob patterns, its static URLs and how many monitored pages it matches now.
+
+The assistant writes paths such as `/blog` on your account's website, so you don't need to give it the domain. A change applies only to what you ask for: adding a page keeps the segment's other patterns and URLs.
+
+A segment only selects pages that are already monitored. If the assistant reports 0 matching pages, the patterns and URLs match none of them: check them, or ask WordLift to monitor those pages.
+
+:::caution
+Deleting a segment is permanent. The assistant deletes one only when you ask for it by name. The pages stay monitored and the expectations stay in your account, but the segment no longer groups them.
+:::
+
+Segment changes apply to the next run. Until then, the results the assistant reports still reflect the previous segments.
+
 ## Result
 
 You have a plain-language summary of your Monitor results and a ranked list of the segments to work on first. The answers reflect the last finished run, so changes to your site or your segments show up after the next run.
@@ -46,6 +68,7 @@ You have a plain-language summary of your Monitor results and a ranked list of t
 
 - **Bot readiness and semantic data quality.** The assistant sees the results by check and by segment.
 - **Not AI readiness.** The site-wide checks are not yet available through the MCP Server (see [Current limitations](./reference.md#current-limitations)).
+- **Segments, not expectations.** The assistant can create, change and delete segments, but not their expectations. Add and edit expectations in the dashboard (see [Define segments and expectations](./define-segments-and-expectations.md#add-expectations)).
 - **Segment-level results, not page-level detail.** To see which rules a single page fails, open it in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
 
 ## Next steps
