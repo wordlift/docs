@@ -2,7 +2,7 @@
 title: Define segments and expectations
 description: Group your pages into segments and attach structured data rules, so Monitor checks every product page, blog post or store page against its own standard.
 sidebar_position: 1
-last_updated: 2026-10-26
+last_updated: 2026-12-22
 ---
 
 # Define segments and expectations
@@ -33,6 +33,8 @@ Expectations attach to a segment and run against every URL that segment matches.
    ![Segment editor with glob patterns for a product segment](/img/monitor/segment-editor.jpg)
 
 5. Check the segment header. It shows how many URLs the segment matches and how many expectations it has. Use it to confirm a pattern as soon as you write it.
+
+You can also create and change segments by asking your AI assistant (see [Ask your AI assistant about Monitor](./ask-your-ai-assistant.md#create-and-change-segments)).
 
 The header also has 2 shortcuts. **View URLs** opens the URL list filtered to the segment. **Duplicate** copies the segment, which helps when 2 segments need similar standards.
 
