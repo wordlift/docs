@@ -1,15 +1,15 @@
 ---
 title: Ask your AI assistant about Monitor
-description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, decide which segments and structured data gaps to fix first, and create or change segments in plain language.
+description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, decide which segments and structured data gaps to fix first, and create or change segments and expectations in plain language.
 sidebar_position: 4
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 ---
 
 # Ask your AI assistant about Monitor
 
 Ask your AI assistant about your Monitor results instead of reading them in the dashboard. Assistants such as Claude and ChatGPT connect through the WordLift Model Context Protocol (MCP) Server. They read the same bot readiness and semantic data quality results you see in **Monitor** > **Status**, and answer in plain language.
 
-Use it to get a quick summary of your site, compare segments, decide which fixes to make first, or create and change your segments.
+Use it to get a quick summary of your site, compare segments, decide which fixes to make first, or create and change your segments and expectations.
 
 ## Prerequisites
 
@@ -60,15 +60,42 @@ Deleting a segment is permanent. The assistant deletes one only when you ask for
 
 Segment changes apply to the next run. Until then, the results the assistant reports still reflect the previous segments.
 
+## Create and change expectations
+
+Ask the assistant to set the rules your segments must meet instead of editing them in the segment editor. For what an expectation is, see [Define segments and expectations](./define-segments-and-expectations.md#add-expectations).
+
+1. Ask for the change, for example:
+   - "Which expectations does the Product segment have?"
+   - "Product pages must carry a Product with offers.price."
+   - "Blog posts should have a BlogPosting with author.name, as recommended."
+   - "Product pages must not carry a Recipe."
+   - "Apply the offers.price rule to the Outlet segment too, as recommended."
+   - "Delete the expectation that blog posts have author.name."
+2. Read the answer. The assistant reports the expectation as Monitor saved it: its type, its property if it has one, whether it must be present or absent, and the segments it applies to with their severity.
+
+An expectation is a rule on a schema.org type, such as `Product`, and optionally a property path on it, such as `offers.price` or `author.name`. The rule says the type or property must be present, unless you ask for it to be absent. It applies to 1 or more segments, each with its own severity: required unless you ask for recommended. For what each severity counts toward, see [Expectations in the Monitor reference](./reference.md#expectations).
+
+Monitor saves types and properties as bare schema.org terms, so `https://schema.org/Product`, `schema:Product` and `Product` are the same rule. Terms from other vocabularies are refused.
+
+A rule never changes once it is saved, so its history stays consistent. A change updates only the segments it applies to and their severity. To change the rule itself, for example from `offers.price` to `offers.priceCurrency`, the assistant creates the new rule and deletes the old one. If you ask for a rule that already exists, the assistant reuses it: it adds the new segments, and the segments it already applies to keep their severity.
+
+A segment can have at most 20 expectations.
+
+:::caution
+Deleting an expectation is permanent. The assistant deletes one only when you ask for it. The segments stay, but they no longer check that rule.
+:::
+
+Expectation changes apply to the next run, like segment changes.
+
 ## Result
 
-You have a plain-language summary of your Monitor results and a ranked list of the segments to work on first. The answers reflect the last finished run, so changes to your site or your segments show up after the next run.
+You have a plain-language summary of your Monitor results and a ranked list of the segments to work on first. The answers reflect the last finished run, so changes to your site, your segments or your expectations show up after the next run.
 
 ## What the assistant can see
 
 - **Bot readiness and semantic data quality.** The assistant sees the results by check and by segment.
 - **Not AI readiness.** The site-wide checks are not yet available through the MCP Server (see [Current limitations](./reference.md#current-limitations)).
-- **Segments, not expectations.** The assistant can create, change and delete segments, but not their expectations. Add and edit expectations in the dashboard (see [Define segments and expectations](./define-segments-and-expectations.md#add-expectations)).
+- **Segments and expectations.** The assistant can create, change and delete both (see [Create and change segments](#create-and-change-segments) and [Create and change expectations](#create-and-change-expectations)).
 - **Segment-level results, not page-level detail.** To see which rules a single page fails, open it in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
 
 ## Next steps

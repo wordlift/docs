@@ -2,7 +2,7 @@
 title: Define segments and expectations
 description: Group your pages into segments and attach structured data rules, so Monitor checks every product page, blog post or store page against its own standard.
 sidebar_position: 1
-last_updated: 2026-12-22
+last_updated: 2026-12-23
 ---
 
 # Define segments and expectations
@@ -64,6 +64,8 @@ A segment with no expectations matches pages but measures nothing. It does not c
 :::
 
 For what each rule kind and severity means, see [Expectations in the Monitor reference](./reference.md#expectations).
+
+You can also create and change expectations by asking your AI assistant (see [Ask your AI assistant about Monitor](./ask-your-ai-assistant.md#create-and-change-expectations)).
 
 ## Result
 
