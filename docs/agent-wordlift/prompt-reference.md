@@ -51,12 +51,6 @@ Provide me with insights on the Reddit exposure of the following domains: [URL]
 
 ## 📝 Content Creation & Enhancement
 
-### Content Expansion
-
-```md className=wlx-send-to-agent
-expand the content of this URL '[URL]' by focusing on the entities '[entity1]' and '[entity2]'
-```
-
 ### Content Creation
 
 ```md className=wlx-send-to-agent

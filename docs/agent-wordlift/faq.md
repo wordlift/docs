@@ -17,13 +17,12 @@ Agent WordLift is [a smart assistant for SEO](https://wordlift.io/blog/en/autono
 
 1. **Content Analysis**: Agent WordLift can analyze text or webpages to extract meaningful insights, such as entities and keywords. This helps understand the content's focus and how it can be optimized for better search engine visibility.
 2. **Entity and Keyword Extraction**: It can automatically identify and extract entities and keywords from content, making it easier to optimize articles, blog posts, and web pages for specific topics or search queries.
-3. **Content Expansion**: Based on specified entities, Agent WordLift can expand the content of a given URL, adding depth and detail to ensure comprehensive coverage of a topic.
-4. **SEO Score Analysis**: The agent can assess the SEO relevance and trustworthiness of content about specific keywords and search intent, providing insights for optimization.
-5. **Keyword Suggestions**: It generates keyword suggestions to improve SEO and content discoverability, helping identify related keywords, their search volume, and other relevant metrics.
-6. **Entity Gap Analysis**: Agent WordLift can identify the gap between entities in your content and those in top-ranking content for specific queries, guiding content enhancement.
-7. **Content Creation**: Leveraging insights from domain-specific searches and broad analyses, Agent WordLift can assist in creating new content that is optimized for both users and search engines.
-8. **Fact-Checking**: The agent can check statements or claims, assessing their accuracy and providing a factuality score.
-9. **Google Trends Analysis**: Agent WordLift integrates with the WordLift Google Trends API to analyze the seasonality of keywords. This feature allows the agent to understand and leverage the seasonality of search terms, providing insights into peak times and trends for better content planning and optimization.
+3. **SEO Score Analysis**: The agent can assess the SEO relevance and trustworthiness of content about specific keywords and search intent, providing insights for optimization.
+4. **Keyword Suggestions**: It generates keyword suggestions to improve SEO and content discoverability, helping identify related keywords, their search volume, and other relevant metrics.
+5. **Entity Gap Analysis**: Agent WordLift can identify the gap between entities in your content and those in top-ranking content for specific queries, guiding content enhancement.
+6. **Content Creation**: Leveraging insights from domain-specific searches and broad analyses, Agent WordLift can assist in creating new content that is optimized for both users and search engines.
+7. **Fact-Checking**: The agent can check statements or claims, assessing their accuracy and providing a factuality score.
+8. **Google Trends Analysis**: Agent WordLift integrates with the WordLift Google Trends API to analyze the seasonality of keywords. This feature allows the agent to understand and leverage the seasonality of search terms, providing insights into peak times and trends for better content planning and optimization.
 
 By automating these tasks, Agent WordLift significantly streamlines the SEO and content optimization process, making it easier for content creators and marketers to achieve their goals.
 
