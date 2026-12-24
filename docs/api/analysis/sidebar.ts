@@ -56,22 +56,6 @@ const sidebar: SidebarsConfig = {
         },
       ],
     },
-    {
-      type: "category",
-      label: "Content Expansions",
-      link: {
-        type: "doc",
-        id: "api/analysis/content-expansions",
-      },
-      items: [
-        {
-          type: "doc",
-          id: "api/analysis/create-content-expansion",
-          label: "Create",
-          className: "api-method post",
-        },
-      ],
-    },
   ],
 };
 
