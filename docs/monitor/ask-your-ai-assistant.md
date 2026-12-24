@@ -1,6 +1,6 @@
 ---
 title: Ask your AI assistant about Monitor
-description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, including AI readiness, decide which segments and structured data gaps to fix first, and create or change segments and expectations in plain language.
+description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, from AI readiness opportunities to the rules a segment fails, decide what to fix first, and create or change segments and expectations in plain language.
 sidebar_position: 4
 last_updated: 2026-12-24
 ---
@@ -29,6 +29,44 @@ Use it to get a quick summary of your site, compare segments, decide which fixes
 3. Read the answer. For a question about your monitored URLs, the assistant lists each segment with its number of pages. It also shows the required rules each segment passes and the recommended markup it is missing.
 
    ![The assistant summarizes monitored URLs by segment, with required rules and recommended markup gaps](/img/monitor/mcp-monitored-urls.png)
+
+For a question about your whole site, the assistant follows the dashboard's order: AI readiness first, then bot readiness, then semantic data quality.
+
+### Read the scores in the answers
+
+The assistant reports the same scores as the dashboard (see [Scores in the Monitor reference](./reference.md#scores)). Two cases often raise questions:
+
+- **A segment with no score.** A segment whose rules are all recommended has no score by design. The assistant shows it as "—", like the dashboard, and leaves it out of a ranking by score.
+- **A warning.** On a segment, a warning means only recommended rules fail: the assistant suggests it as an improvement, not as a failure.
+
+## Ask about AI readiness
+
+Ask what your site could do to be found, understood and used by AI. For what each check verifies, see [Site-wide checks in the Monitor reference](./reference.md#site-wide-checks).
+
+1. Ask, for example:
+   - "How ready is my site for AI?"
+   - "What could I add to help AI understand my site?"
+   - "Which AI crawlers does my robots.txt block, and which does it allow?"
+   - "How do I publish an llms.txt?"
+   - "When did Monitor last check AI readiness?"
+2. Read the answer. For each check, the assistant gives its state, what the last check found and, when there is something to do, the next step: how to add it, how to fix it, or what it means if it is intentional.
+
+Like the dashboard, the assistant presents a missing signal as an opportunity that depends on your goals, not as a failure. A crawler you block is reported as your policy. A check that couldn't run, for example because your bot protection refused the request, is reported as not verified, not as missing.
+
+## Ask about a segment
+
+Ask about one segment by its name to see which rules hold it back and on how many pages.
+
+1. Ask, for example:
+   - "How is the Blog segment doing?"
+   - "Which rules does the Product segment fail, and on how many pages?"
+   - "Which required rules fail on product pages?"
+   - "Which of my segments have no required rules?"
+2. Read the answer. For each expectation of the segment, the assistant gives its severity and how many of the segment's pages pass it, fail it or are still waiting for a result.
+
+Name the segment as it appears in the dashboard, in any case: you don't need its ID. Monitor never answers about a segment with a similar name instead: if no segment has the name you give, the assistant suggests the closest names, or lists your segments.
+
+To see which rules a single page fails, open the segment's pages in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
 
 ## Decide what to fix first
 
@@ -88,6 +126,17 @@ Deleting an expectation is permanent. The assistant deletes one only when you as
 :::
 
 Expectation changes apply to the next run, like segment changes.
+
+## Example: from a low score to a new rule
+
+A typical conversation moves from the whole site to one segment, then to a change:
+
+1. "How is my website doing?" The assistant summarizes AI readiness, bot readiness and semantic data quality, and names the segment with the lowest score, for example Blog.
+2. "Why does Blog score so low?" The assistant lists the Blog rules that fail, for example that 40 of 50 posts lack `author.name`.
+3. "Blog posts must have a BlogPosting with author.name." The assistant creates the expectation, or reuses it if it already exists, and reports it as Monitor saved it.
+4. "When will I see the effect?" After the next run: until then, the results still reflect the previous rules.
+
+Ask the assistant to turn the conversation into a task list for your team at any point.
 
 ## Result
 
