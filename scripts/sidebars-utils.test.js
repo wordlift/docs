@@ -11,7 +11,6 @@ const sidebarPaths = [
   "./docs/api/fact-check/sidebar",
   "./docs/api/graphql/sidebar",
   "./docs/api/gsc-url-inspections/sidebar",
-  "./docs/api/inspector/sidebar",
   "./docs/api/long-tail/sidebar",
   "./docs/api/manager/sidebar",
   "./docs/api/middleware/sidebar",
