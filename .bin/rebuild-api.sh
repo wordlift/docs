@@ -9,7 +9,6 @@ npm run docusaurus clean-api-docs content-evaluations && npm run docusaurus gen-
 npm run docusaurus clean-api-docs events && npm run docusaurus gen-api-docs events
 npm run docusaurus clean-api-docs fact-check && npm run docusaurus gen-api-docs fact-check
 npm run docusaurus clean-api-docs graphql && npm run docusaurus gen-api-docs graphql
-npm run docusaurus clean-api-docs inspector && npm run docusaurus gen-api-docs inspector
 npm run docusaurus clean-api-docs long-tail && npm run docusaurus gen-api-docs long-tail
 npm run docusaurus clean-api-docs manager && npm run docusaurus gen-api-docs manager
 npm run docusaurus clean-api-docs middleware && npm run docusaurus gen-api-docs middleware

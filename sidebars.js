@@ -523,11 +523,6 @@ const sidebars = {
         },
         {
           type: "category",
-          label: "Inspector",
-          items: loadSidebar("./docs/api/inspector/sidebar"),
-        },
-        {
-          type: "category",
           label: "KPI Events",
           items: loadSidebar("./docs/api/events/sidebar"),
         },
