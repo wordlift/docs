@@ -1,13 +1,13 @@
 ---
 title: Ask your AI assistant about Monitor
-description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, decide which segments and structured data gaps to fix first, and create or change segments and expectations in plain language.
+description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, including AI readiness, decide which segments and structured data gaps to fix first, and create or change segments and expectations in plain language.
 sidebar_position: 4
-last_updated: 2026-12-23
+last_updated: 2026-12-24
 ---
 
 # Ask your AI assistant about Monitor
 
-Ask your AI assistant about your Monitor results instead of reading them in the dashboard. Assistants such as Claude and ChatGPT connect through the WordLift Model Context Protocol (MCP) Server. They read the same bot readiness and semantic data quality results you see in **Monitor** > **Status**, and answer in plain language.
+Ask your AI assistant about your Monitor results instead of reading them in the dashboard. Assistants such as Claude and ChatGPT connect through the WordLift Model Context Protocol (MCP) Server. They read the same AI readiness, bot readiness and semantic data quality results you see in **Monitor** > **Status**, and answer in plain language.
 
 Use it to get a quick summary of your site, compare segments, decide which fixes to make first, or create and change your segments and expectations.
 
@@ -24,6 +24,8 @@ Use it to get a quick summary of your site, compare segments, decide which fixes
    - "What can you tell me about my monitored URLs?"
    - "How is my website doing?"
    - "Which segments need the most attention?"
+   - "Which AI crawlers can reach my site?"
+   - "Why does the Product segment score so low?"
 3. Read the answer. For a question about your monitored URLs, the assistant lists each segment with its number of pages. It also shows the required rules each segment passes and the recommended markup it is missing.
 
    ![The assistant summarizes monitored URLs by segment, with required rules and recommended markup gaps](/img/monitor/mcp-monitored-urls.png)
@@ -93,8 +95,8 @@ You have a plain-language summary of your Monitor results and a ranked list of t
 
 ## What the assistant can see
 
-- **Bot readiness and semantic data quality.** The assistant sees the results by check and by segment.
-- **Not AI readiness.** The site-wide checks are not yet available through the MCP Server (see [Current limitations](./reference.md#current-limitations)).
+- **AI readiness.** The assistant sees the 6 site-wide checks grouped into Reach, Understand and Act, with the same states as the dashboard. It names the AI crawlers your crawl rules block, and, like the dashboard, it treats a blocked crawler as your policy, not a failure.
+- **Bot readiness and semantic data quality.** The assistant sees the results by check and by segment, and for a segment, how many of its pages pass or fail each rule.
 - **Segments and expectations.** The assistant can create, change and delete both (see [Create and change segments](#create-and-change-segments) and [Create and change expectations](#create-and-change-expectations)).
 - **Segment-level results, not page-level detail.** To see which rules a single page fails, open it in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
 
