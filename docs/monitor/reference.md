@@ -83,6 +83,8 @@ AI readiness has no score. The 2 page-level panels are scored as follows:
 | Bot readiness | The share of page checks that pass, across all URLs. |
 | Semantic data quality | The share of required expectation evaluations that pass, overall and per segment. Recommended rules affect status but not the score. |
 
+A segment whose rules are all recommended has no score, by design: the dashboard shows it as **—**. Its status still says how its recommended rules do: a warning means only recommended rules fail, an improvement to make rather than a failure.
+
 The dashboard colors both scores by the same bands: green from 80%, amber from 50% and red below 50%.
 
 ## Defaults and limits
