@@ -273,15 +273,16 @@ const config = {
                     logoClass: "php",
                 },
             ],
-            algolia: {
+            docsearch: {
               appId: "KT7EPQGS5A",
               apiKey: "4443307bcba39f1d7cc5c4d492411b6e",
-              indexName: "docs_wordlift_io",
+              indices: [{name: "docs_wordlift_io"}],
               contextualSearch: false,
             },
         }),
 
     plugins: [
+        "@docsearch/docusaurus-adapter",
         function nodeCoreModuleFallbackPlugin() {
             return {
                 name: "node-core-module-fallback-plugin",
