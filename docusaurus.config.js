@@ -39,6 +39,8 @@ const config = {
         defaultLocale: "en",
         locales: ["en"],
     },
+    // Optional chat loader, off by default (see the module).
+    clientModules: [require.resolve("./src/clientModules/chatPreview.js")],
     scripts: [
         {
             src: "https://cdn.zapier.com/packages/partner-sdk/v0/zapier-elements/zapier-elements.esm.js",
