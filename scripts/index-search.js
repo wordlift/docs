@@ -20,6 +20,15 @@ const BUILD_DIR = path.join(__dirname, "..", "build");
 /** The site has about 5,000 records: far fewer means that the build is broken. */
 const MIN_RECORDS = 2500;
 
+/** The URL's decoded path, or null when it has a malformed `%` escape. */
+function decodePath(url) {
+  try {
+    return decodeURIComponent(new URL(url).pathname);
+  } catch {
+    return null;
+  }
+}
+
 /**
  * Follows links from the home page, as the scraper did. The sitemap also lists
  * outdated pages that nothing links to, which must stay out of search.
@@ -30,7 +39,12 @@ function getSiteRecords(buildDir) {
   const records = [];
 
   for (const url of urls) {
-    const file = path.join(buildDir, decodeURIComponent(new URL(url).pathname), "index.html");
+    const page = decodePath(url);
+    if (page === null) {
+      console.warn(`Skipped a malformed link: ${url}`);
+      continue;
+    }
+    const file = path.join(buildDir, page, "index.html");
     if (!fs.existsSync(file)) continue; // Not a page, for example a download.
     const html = fs.readFileSync(file, "utf8");
     // The scraper indexed the home page without the slash, and IDs depend on it.

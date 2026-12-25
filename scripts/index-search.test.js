@@ -81,14 +81,19 @@ test("indexes the pages that are linked from the home page", (t) => {
     fs.writeFileSync(path.join(buildDir, name, "index.html"), page(html));
   };
   write("", `<h1>Home</h1><a href="/guide#setup">1</a><a href="/llms.txt">2</a>
-    <a href="https://wordlift.io/blog/">3</a><a href="http://[">4</a><a href="mailto:a@b.c">5</a>`);
+    <a href="https://wordlift.io/blog/">3</a><a href="http://[">4</a><a href="mailto:a@b.c">5</a><a href="/50%/">6</a>`);
   write("guide", '<h1>Guide</h1><a href="next/">1</a><a href="/">2</a>');
   write("guide/next", "<h1>Next</h1>");
   write("orphan", "<h1>Orphan</h1>");
+  const warn = t.mock.method(console, "warn", () => {});
 
   assert.deepEqual(
     getSiteRecords(buildDir).map((record) => record.url),
     ["https://docs.wordlift.io", URL_, `${URL_}next/`],
+  );
+  assert.deepEqual(
+    warn.mock.calls.map((call) => call.arguments),
+    [["Skipped a malformed link: https://docs.wordlift.io/50%/"]],
   );
 });
 
