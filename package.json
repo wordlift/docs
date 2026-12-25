@@ -10,6 +10,8 @@
     "deploy": "docusaurus deploy",
     "clear": "docusaurus clear",
     "serve": "docusaurus serve",
+    "index:search": "node scripts/index-search.js",
+    "test:search": "node --test scripts/index-search.test.js",
     "test:sidebars": "node scripts/sidebars-utils.test.js",
     "write-translations": "docusaurus write-translations",
     "write-heading-ids": "docusaurus write-heading-ids",
@@ -42,6 +44,8 @@
     "@tsconfig/docusaurus": "^2.0.9",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
+    "algoliasearch": "^5.52.1",
+    "cheerio": "1.0.0-rc.12",
     "typescript": "~5.6.2"
   },
   "browserslist": {
