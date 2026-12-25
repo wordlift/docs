@@ -1,0 +1,13 @@
+diff --git a/node_modules/@docsearch/modal/dist/esm/modal.js b/node_modules/@docsearch/modal/dist/esm/modal.js
+index b729d9f..3ba8dfe 100644
+--- a/node_modules/@docsearch/modal/dist/esm/modal.js
++++ b/node_modules/@docsearch/modal/dist/esm/modal.js
+@@ -15,7 +15,7 @@ function DocSearchModal(props) {
+ 		var _props$portalContaine;
+ 		return (_props$portalContaine = props.portalContainer) !== null && _props$portalContaine !== void 0 ? _props$portalContaine : document.body;
+ 	}, [props.portalContainer]);
+-	const initialScroll = React.useMemo(() => window.scrollY, []);
++	const initialScroll = React.useMemo(() => window.scrollY, [isModalActive]);
+ 	React.useEffect(() => {
+ 		registerView("modal");
+ 	}, [registerView]);
