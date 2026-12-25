@@ -88,17 +88,46 @@ test("indexes the pages that are linked from the home page", (t) => {
 
   assert.deepEqual(
     getSiteRecords(buildDir).map((record) => record.url),
-    ["https://docs.wordlift.io/", URL_, `${URL_}next/`],
+    ["https://docs.wordlift.io", URL_, `${URL_}next/`],
   );
 });
 
-test("replaces the index only when there are enough records", async () => {
+/** Records the calls, and fails the one named `failOn`. */
+function fakeClient(failOn) {
   const calls = [];
-  const client = { replaceAllObjects: async (request) => calls.push(request) };
-  await assert.rejects(replaceIndex(client, [{ objectID: "1" }], 2), /index was not changed/);
-  assert.equal(calls.length, 0);
+  const call = (name, describe) => async (request) => {
+    calls.push(describe(request));
+    if (name === failOn) throw new Error("Not enough rights");
+    return { taskID: calls.length };
+  };
+  return {
+    calls,
+    operationIndex: call("operationIndex", ({ indexName, operationIndexParams: params }) =>
+      [params.operation, indexName, params.destination].join(" "),
+    ),
+    clearObjects: call("clearObjects", ({ indexName }) => `clear ${indexName}`),
+    saveObjects: call("saveObjects", ({ indexName, objects }) => `save ${indexName} ${objects.length}`),
+    waitForTask: async () => {},
+  };
+}
 
-  const objects = [{ objectID: "1" }, { objectID: "2" }];
-  await replaceIndex(client, objects, 2);
-  assert.deepEqual(calls, [{ indexName: "docs_wordlift_io", objects }]);
+test("fills a temporary index and moves it over the live one", async () => {
+  const client = fakeClient();
+  await replaceIndex(client, [{ objectID: "1" }, { objectID: "2" }], 2);
+  assert.deepEqual(client.calls, [
+    "copy docs_wordlift_io docs_wordlift_io_tmp",
+    "clear docs_wordlift_io_tmp",
+    "save docs_wordlift_io_tmp 2",
+    "move docs_wordlift_io_tmp docs_wordlift_io",
+  ]);
+});
+
+test("leaves the live index alone when something goes wrong", async () => {
+  const tooFew = fakeClient();
+  await assert.rejects(replaceIndex(tooFew, [{ objectID: "1" }], 2), /index was not changed/);
+  assert.deepEqual(tooFew.calls, []);
+
+  const refused = fakeClient("saveObjects");
+  await assert.rejects(replaceIndex(refused, [{ objectID: "1" }], 1), /Not enough rights/);
+  assert.ok(!refused.calls.some((call) => call.startsWith("move")));
 });

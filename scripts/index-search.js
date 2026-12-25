@@ -14,6 +14,8 @@ const { getLinks, getRecords } = require("./search-records");
 
 const SITE_URL = "https://docs.wordlift.io";
 const INDEX_NAME = "docs_wordlift_io";
+/** The scraper's name for it, in case the write key is limited to these two. */
+const TMP_INDEX_NAME = `${INDEX_NAME}_tmp`;
 const BUILD_DIR = path.join(__dirname, "..", "build");
 /** The site has about 5,000 records: far fewer means that the build is broken. */
 const MIN_RECORDS = 2500;
@@ -23,22 +25,27 @@ const MIN_RECORDS = 2500;
  * outdated pages that nothing links to, which must stay out of search.
  */
 function getSiteRecords(buildDir) {
-  const urls = new Set([`${SITE_URL}/`]);
+  const homeUrl = `${SITE_URL}/`;
+  const urls = new Set([homeUrl]);
   const records = [];
 
   for (const url of urls) {
     const file = path.join(buildDir, decodeURIComponent(new URL(url).pathname), "index.html");
     if (!fs.existsSync(file)) continue; // Not a page, for example a download.
     const html = fs.readFileSync(file, "utf8");
-    records.push(...getRecords(html, url));
+    // The scraper indexed the home page without the slash, and IDs depend on it.
+    records.push(...getRecords(html, url === homeUrl ? SITE_URL : url));
     getLinks(html, url).forEach((link) => urls.add(link)); // Also visited by this loop.
   }
   return records;
 }
 
 /**
- * Replaces the index in one step, so search never serves a partial index.
- * Algolia keeps the index's settings, rules and synonyms.
+ * Fills a temporary index, then moves it over the live one, so search never
+ * serves a partial index. The settings, rules and synonyms are kept.
+ *
+ * Unlike the client's `replaceAllObjects`, the temporary index has a fixed name,
+ * so the next run reuses what a cancelled deploy leaves behind.
  */
 async function replaceIndex(client, records, minRecords = MIN_RECORDS) {
   if (records.length < minRecords) {
@@ -46,7 +53,30 @@ async function replaceIndex(client, records, minRecords = MIN_RECORDS) {
       `Found ${records.length} records, expected at least ${minRecords}: the index was not changed.`,
     );
   }
-  await client.replaceAllObjects({ indexName: INDEX_NAME, objects: records });
+  const wait = ({ taskID }) => client.waitForTask({ indexName: TMP_INDEX_NAME, taskID });
+
+  await wait(
+    await client.operationIndex({
+      indexName: INDEX_NAME,
+      operationIndexParams: {
+        operation: "copy",
+        destination: TMP_INDEX_NAME,
+        scope: ["settings", "rules", "synonyms"],
+      },
+    }),
+  );
+  await wait(await client.clearObjects({ indexName: TMP_INDEX_NAME }));
+  await client.saveObjects({
+    indexName: TMP_INDEX_NAME,
+    objects: records,
+    waitForTasks: true,
+  });
+  await wait(
+    await client.operationIndex({
+      indexName: TMP_INDEX_NAME,
+      operationIndexParams: { operation: "move", destination: INDEX_NAME },
+    }),
+  );
 }
 
 async function main() {
