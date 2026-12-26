@@ -390,6 +390,14 @@ const config = {
                         from: "/pages/pkg-builder/",
                     },
                     {
+                        to: "/agent-wordlift/use-the-agent/",
+                        from: "/agent-wordlift/tips/",
+                    },
+                    {
+                        to: "/agent-wordlift/",
+                        from: "/agent-wordlift/highlights/",
+                    },
+                    {
                         to: "/",
                         from: "/:any*", // this will match any path
                     },

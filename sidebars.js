@@ -33,11 +33,10 @@ const agentWordLiftSidebarItems = [
     label: "Overview"
   },
   "agent-wordlift/getting-started",
-  "agent-wordlift/tips",
-  "agent-wordlift/highlights",
+  "agent-wordlift/use-the-agent",
+  "agent-wordlift/capabilities-and-limits",
   "agent-wordlift/data-privacy-and-security",
   "agent-wordlift/prompt-reference",
-  "agent-wordlift/faq",
   "agent-wordlift/integrations",
   {
     type: "doc",
@@ -53,6 +52,7 @@ const agentWordLiftSidebarItems = [
     },
     items: agentWordLiftWorkflowItems,
   },
+  "agent-wordlift/faq",
 ];
 
 /** @type {import('@docusaurus/plugin-content-docs').SidebarsConfig} */
