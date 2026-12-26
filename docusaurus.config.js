@@ -80,6 +80,19 @@ const config = {
     themeConfig:
     /** @type {import('@docusaurus/preset-classic').ThemeConfig} */
         ({
+            // docusaurus-plugin-image-zoom: images in doc content, except icons
+            // in tables, linked images and the `img--plain` opt-out class. The
+            // frame rule in src/css/custom.css uses the same exclusions.
+            zoom: {
+                selector: ".markdown img:not(table img):not(a img):not(.img--plain)",
+                background: {
+                    light: "rgba(255, 255, 255, 0.95)",
+                    dark: "rgba(27, 27, 29, 0.95)",
+                },
+                config: {
+                    margin: 24,
+                },
+            },
             navbar: {
                 title: "Guide",
                 logo: {
@@ -285,6 +298,7 @@ const config = {
 
     plugins: [
         "@docsearch/docusaurus-adapter",
+        "docusaurus-plugin-image-zoom",
         function nodeCoreModuleFallbackPlugin() {
             return {
                 name: "node-core-module-fallback-plugin",
