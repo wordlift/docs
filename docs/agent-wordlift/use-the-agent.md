@@ -103,7 +103,7 @@ Ratings help WordLift improve the agent.
 
 ## Check your usage
 
-Each plan comes with a monthly allowance of agent requests. Your usage shows at the top of the agent (in the side panel, under **⋯**), as a meter. Select it to see the details, for example "50 of 75 requests · resets 1 Jan, 01:00".
+Each plan comes with a monthly allowance of agent requests. Your usage shows as a meter at the top of the agent: select it to see the details, for example "50 of 75 requests · resets 1 Jan, 01:00". In the side panel, the details show under **⋯**.
 
 When you reach the limit, the agent shows "You've reached your agent request limit" with the date it resets and a link to the plans. You can still read your conversations until then. See [Capabilities and limits](./capabilities-and-limits.md#limits).
 
