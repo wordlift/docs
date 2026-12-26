@@ -276,3 +276,38 @@ h2[title="Graph KPI"] {
   font-family: 'Open Sans', sans-serif !important;
   color: var(--white-07) !important;
 }
+
+/*
+ * Content screenshots: a light frame so they stand out from the page in
+ * both themes. Same exclusions as `themeConfig.zoom.selector` in
+ * docusaurus.config.js (icons in tables, linked images, `img--plain`), plus
+ * SVG diagrams, whether served as files or inlined as data URIs.
+ */
+.markdown img:not(table img):not(a img):not(.img--plain):not([src$='.svg']):not([src^='data:image/svg']) {
+  border: 1px solid var(--ifm-color-emphasis-300);
+  border-radius: 8px;
+}
+
+/* Top-align cells so tall tables read row by row. */
+.markdown td {
+  vertical-align: top;
+}
+
+/* Show the zoomed image (docusaurus-plugin-image-zoom) above the sticky navbar. */
+.medium-zoom-overlay,
+.medium-zoom-image--opened {
+  z-index: calc(var(--ifm-z-index-fixed) + 1);
+}
+
+/*
+ * Zoom overlay colour per theme. `!important` beats the inline background
+ * that medium-zoom sets, which the plugin computes once at page load and so
+ * keeps the old theme's colour after a theme toggle and a route change.
+ */
+html[data-theme='light'] .medium-zoom-overlay {
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+html[data-theme='dark'] .medium-zoom-overlay {
+  background: rgba(27, 27, 29, 0.95) !important;
+}
