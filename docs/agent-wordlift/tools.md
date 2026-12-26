@@ -22,7 +22,7 @@ Agent WordLift gives SEO, content and technical teams **20+ specialized tools** 
 
 The agent has two parts:
 
-- **Your knowledge graph** remembers facts about your site: entities, relationships, structured data, search signals and where each fact came from.
+- **Your [knowledge graph](/knowledge-graph/)** holds facts about your site: entities, relationships, structured data, search signals and where each fact came from.
 - **The AI** reads your question, picks the tools it needs, gathers the evidence and writes the answer.
 
 One question can use several tools. For example, a [rankings drop audit](./workflows/rankings-drop-audit.md) can combine Search Console data, Google Analytics, query analysis, entity analysis, content evaluation and internal linking suggestions.
@@ -43,7 +43,7 @@ One question can use several tools. For example, a [rankings drop audit](./workf
 
 ## Tool families {#tool-families}
 
-The families below give the big picture, not the full list of tools. Not every tool is available everywhere: some tools and data sources, such as Google Ads or Botify data, are available only through [Integrations](./integrations.md), not in the dashboard. For what the agent in the dashboard can use, see [Capabilities and limits](./capabilities-and-limits.md#data-sources).
+The families below give the big picture, not the full list of tools. For what the agent in the dashboard can use, and the data each capability needs, see [Capabilities and limits](./capabilities-and-limits.md).
 
 ### Search performance {#search-performance}
 
@@ -65,7 +65,7 @@ With both Search Console and Google Analytics connected, the agent can follow a 
 
 ### Keywords and demand {#keywords-and-demand}
 
-Discovering and mapping search demand: keyword suggestions, intent grouping, Google Trends, Google Ads insights and cannibalization.
+Discovering and mapping search demand: keyword suggestions, intent grouping, Google Trends and cannibalization.
 
 Try it: [Keyword discovery](./workflows/keyword-discovery.md).
 

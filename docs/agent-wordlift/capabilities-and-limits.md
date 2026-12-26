@@ -19,17 +19,17 @@ You don't pick tools: ask your question, and the agent chooses the tools it need
 | --- | --- | --- | --- |
 | **Search performance** | "Which pages lost the most clicks in the last 28 days?" | Google Search Console | [Rankings drop audit](./workflows/rankings-drop-audit.md), [Search Console](./workflows/google-search-console.md) |
 | **Traffic and engagement** | "How much traffic did AI assistants send us in the last 60 days?" | Google Analytics | [AI visibility](./workflows/ai-visibility-analysis.md) |
-| **Knowledge graph** | "Which entities are missing from my page about ‹topic›?" | The selected graph | [Entity research](./workflows/enhanced-entity-research.md), [Internal links](./workflows/create-internal-links.md) |
+| **Knowledge graph** | "Which entities is ‹URL› missing for the query ‹query›?" | A URL and a query; the selected graph for internal links | [Entity research](./workflows/enhanced-entity-research.md), [Internal links](./workflows/create-internal-links.md) |
 | **SERP and AI search** | "Does an AI Overview cite my site for ‹query›?" | A query | [AI visibility](./workflows/ai-visibility-analysis.md) |
 | **Keywords and demand** | "Suggest keywords around ‹topic› and show their seasonality." | A topic | [Keyword discovery](./workflows/keyword-discovery.md), [Cannibalization](./workflows/keyword-cannibalization.md) |
 | **Content evaluation** | "Evaluate how well ‹URL› matches the query ‹query›." | A URL or a text | [Content quality](./workflows/content-evaluation.md), [Query match](./workflows/analyzing-query-match.md) |
-| **Authority** | "How does ‹domain› compare on domain authority?" | A domain or brand | – |
+| **Authority** | "Compare the domain authority of ‹domain› and ‹competitor›." | A domain or brand | – |
 | **Local SEO** | "Analyze the Google Business Profile of ‹business› in ‹city›." | A business name and location | [Local SEO](./workflows/local-seo-analysis.md), [Local SEO tools](./workflows/local-seo-tools-guide.md) |
 | **Community research** | "What do people on Reddit ask about ‹topic›?" | A topic | [Reddit research](./workflows/research-content-ideas.md) |
 | **Web research** | "Read ‹URL› and summarize what it says about ‹topic›." | A question or a URL | – |
 | **Monitor** | "Summarize this graph's Monitor status report." | [Monitor](/monitor/) turned on for the graph | – |
 | **Writing and reports** | "Draft five LinkedIn posts from ‹URL›." | Depends on the question | [Social posts](./workflows/create-social-media-posts.md), [Product descriptions](./workflows/create-product-description.md) |
-| **Graph updates** | "Add this JSON-LD to the knowledge graph: …" | The selected graph | [Authorship markup](./workflows/adding-authorship-markup.md) |
+| **Graph updates** | "Add this JSON-LD to the knowledge graph: …" | The selected graph, not connected to WordPress | [Authorship markup](./workflows/adding-authorship-markup.md) |
 
 Not sure what the agent can see for your graph? Ask: "What data do you have access to for this site? Which sources are connected, and what is missing?"
 
@@ -63,20 +63,18 @@ Not sure what the agent can see for your graph? Ask: "What data do you have acce
 
 Starter prompts that need a missing source are hidden. The dashboard doesn't connect Google Business Profile: Local SEO tools look up a business by its name and location, so they don't need that connection.
 
-Some tools and sources, such as Google Ads or Botify data, are available only through [Integrations](./integrations.md) (MCP, API, CLI), not in the dashboard.
-
 ## Limits {#limits}
 
 | Limit | Details |
 | --- | --- |
-| Plan | Agent WordLift is not included in starter plans. |
+| Plan | Agent WordLift is not included in starter plans. Some tools, such as entity gap analysis, authorship markup and graph updates, are available only on accounts that include them. |
 | Monthly requests | Each plan has a monthly allowance of agent requests. When it is used up, you can't send messages until it resets. See [Check your usage](./use-the-agent.md#check-your-usage). |
 | One graph at a time | A conversation belongs to one graph and reads only that graph's data. Conversations don't move to another graph. |
 | Run time | The agent stops working on a question after 10 minutes, also when it works in the background. |
 | Questions from the agent | The agent asks you at most two questions per message you send. |
 | Editing | You can't edit a sent message or regenerate an answer. **Edit as new** starts a new conversation instead. |
 | File upload | You can't upload files. Paste the text or give a URL instead. |
-| File links | Links to files and images the agent created expire. |
+| File links | Links to files and images the agent created expire. See [Charts, diagrams and files](./use-the-agent.md#charts-and-files). |
 | Share links | Only people signed in to WordLift can open a share link. |
 | Older conversations | Conversations from agent.wordlift.io are not imported. See [Manage conversations](./use-the-agent.md#manage-conversations). |
 | Language | Some analyses of texts and queries don't support Chinese. |

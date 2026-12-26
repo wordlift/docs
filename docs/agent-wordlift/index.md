@@ -15,7 +15,7 @@ The agent works on one knowledge graph at a time. Your knowledge graph is WordLi
 
 - **Search performance:** "Which pages lost the most clicks in the last 28 days?"
 - **AI search:** "Does an AI Overview or AI Mode cite my site for my top 10 queries?"
-- **Knowledge graph:** "Which entities are missing from my page about ‹topic›?"
+- **Knowledge graph:** "How should we measure the knowledge graph's impact on this site: variant and control, dates, events and tools?"
 - **Content and audits:** "What analyses and audits can you run for this site that I could present?"
 
 For everything the agent can do, with the data each capability needs, see [Capabilities and limits](./capabilities-and-limits.md).
