@@ -298,3 +298,16 @@ h2[title="Graph KPI"] {
 .medium-zoom-image--opened {
   z-index: calc(var(--ifm-z-index-fixed) + 1);
 }
+
+/*
+ * Zoom overlay colour per theme. `!important` beats the inline background
+ * that medium-zoom sets, which the plugin computes once at page load and so
+ * keeps the old theme's colour after a theme toggle and a route change.
+ */
+html[data-theme='light'] .medium-zoom-overlay {
+  background: rgba(255, 255, 255, 0.95) !important;
+}
+
+html[data-theme='dark'] .medium-zoom-overlay {
+  background: rgba(27, 27, 29, 0.95) !important;
+}

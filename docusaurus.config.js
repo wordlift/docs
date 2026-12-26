@@ -85,10 +85,9 @@ const config = {
             // frame rule in src/css/custom.css uses the same exclusions.
             zoom: {
                 selector: ".markdown img:not(table img):not(a img):not(.img--plain)",
-                background: {
-                    light: "rgba(255, 255, 255, 0.95)",
-                    dark: "rgba(27, 27, 29, 0.95)",
-                },
+                // Overlay colours live in src/css/custom.css: the plugin's
+                // `background` option goes stale after a theme toggle plus
+                // a route change.
                 config: {
                     margin: 24,
                 },
