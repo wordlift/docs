@@ -22,7 +22,7 @@ The agent works in the WordLift dashboard, on one of your knowledge graphs. You 
 
 The agent opens on the graph you picked. The pill at the top ("Scoped to ‹your site›") shows which graph it reads. To work on another graph, pick it in the graph selector.
 
-<img src={require('./images/agent-wordlift-workspace.png').default} alt="The first screen of the agent: starter prompts under Try asking, and prompts to connect Search Console and Google Analytics" width="720" />
+<img src={require('./images/agent-wordlift-workspace.png').default} alt="The first screen of the agent: starter prompts under Try asking, and prompts to connect Search Console and Google Analytics" width="720" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px'}} />
 
 <a id="2-connect-search-console-and-google-analytics"></a>
 

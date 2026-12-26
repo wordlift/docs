@@ -85,7 +85,7 @@ Sometimes the agent needs more information, for example which Search Console pro
 
 On the other pages of a graph, select **Agent** in the header to open the agent in a side panel, next to the page you are on. It shows the same conversation as the full-page agent.
 
-<img src={require('./images/agent-wordlift-side-panel.png').default} alt="The side panel of the agent, open next to the Data Sources page, with the Graph and Page context chips above the box" width="720" />
+<img src={require('./images/agent-wordlift-side-panel.png').default} alt="The side panel of the agent, open next to the Data Sources page, with the Graph and Page context chips above the box" width="540" style={{border: '1px solid var(--ifm-color-emphasis-300)', borderRadius: '8px'}} />
 
 - **Context chips:** above the box, chips show what the agent receives with your message, such as the graph, the page you are on and, where there is one, the entity or URL in view. Select **×** on a chip to leave it out.
 - **More actions:** select **⋯** for the Data Privacy switch, your usage and, once the conversation has messages, **New conversation** and **Share**.
