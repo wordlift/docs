@@ -1,172 +1,51 @@
 ---
 sidebar_position: 0
-hide_title: true
 title: Overview
 ---
 
-import Tabs from '@theme/Tabs';
-import TabItem from '@theme/TabItem';
+# Agent WordLift
 
-:::info Version Notice
-Latest Documentation Update: May 2026 - Added the Agent WordLift Tools reference, explaining how **20+ specialized SEO, content, Knowledge Graph, analytics, local SEO, and automation tools** are organized into tool families and accessed through Agent WordLift, MCP, CLI, API, and integrations.
+Agent WordLift is WordLift's SEO agent. You ask it a question in your own words, and it answers by reading your knowledge graph, the data connected to it, and the web. It can look up search performance, check what AI answers cite, find entity gaps, evaluate pages, and write or export reports.
+
+The agent works on one knowledge graph at a time. It reads that graph and the data sources you connected to it, such as Google Search Console and Google Analytics, and nothing from your other graphs.
+
+## What you can ask
+
+- **Search performance:** clicks, queries and drops from Search Console and Analytics.
+- **Knowledge graph:** entities, gaps, internal linking and structured data.
+- **SERP and AI Overviews:** who ranks, what AI answers cite, fan-out queries.
+- **Content and audits:** evaluate pages, fact-check, write and export reports.
+
+For the full list, the data each capability needs, and the limits, see [Capabilities and limits](./capabilities-and-limits.md).
+
+## Which plans include it
+
+Agent WordLift is included in paid WordLift plans. Starter plans don't include it: on a starter plan the agent shows "Agent WordLift isn't in your plan" with a link to the plans. Each plan comes with a monthly allowance of agent requests. See [WordLift pricing](https://wordlift.io/pricing/) for the plans and their allowances.
+
+## Where to use it
+
+| Where | Best for | Start here |
+| --- | --- | --- |
+| **WordLift dashboard** | Asking questions about one graph, with saved conversations, charts and files. No API key needed. | [Get started](./getting-started.md) |
+| **MCP** | Using WordLift's tools from Claude, ChatGPT, Copilot, Gemini or another AI assistant. | [MCP integration](./integrations.md#agent-wordlift-model-context-protocol-mcp-integration) |
+| **API** | Sending questions to the agent from your own application. | [Agent WordLift API](./integrations.md#agent-wordlift-api-integration) |
+| **CLI** | Running the agent from a terminal or a script. | [Agent WordLift CLI](./integrations.md#agent-wordlift-cli-integration) |
+| **Chrome extension** | Checking a page's WordLift setup while you browse. | [Agent WordLift Extension](/apps-tools-plugins/agent-wordlift-extension/) |
+
+The dashboard is the place to start. The other surfaces are covered on the [Integrations](./integrations.md) page.
+
+:::note
+Conversations from the older agent at agent.wordlift.io are not moved to the dashboard. You can still open them from **Older conversations** at the bottom of the conversation list.
 :::
 
-# 🤖 Welcome to Agent WordLift - Your Marketing & AI SEO Agent
+## Learn more
 
-<div style={{textAlign: 'center', margin: '2rem 0'}}>
-<p style={{fontSize: '1.2rem', color: 'var(--ifm-color-emphasis-600)'}}>
-Your AI-Powered SEO Companion for Smart Content Optimization
-</p>
+- [Get started](./getting-started.md): open the agent, connect your data, ask a first question.
+- [Use the agent](./use-the-agent.md): conversations, sharing, the side panel, files and usage.
+- [Capabilities and limits](./capabilities-and-limits.md): what the agent can do and the messages you may see.
+- [Data privacy and security](./data-privacy-and-security.md): what is saved and who can see it.
+- [Tools](./tools.md): how the agent's tools are organized.
+- [Prompt Library](./prompt-reference.md) and [Workflows](./workflows.md): prompts and step-by-step recipes.
+- [FAQ](./faq.md)
 
-<div style={{display: 'flex', justifyContent: 'center', gap: '1rem', marginBottom: '2rem', flexWrap: 'wrap'}}>
-<span className="badge badge--success">SEO Automation</span>
-<span className="badge badge--primary">Content Intelligence</span>
-<span className="badge badge--info">AI-Powered</span>
-<span className="badge badge--warning">GraphQL Skill</span>
-</div>
-</div>
-
-## Quick Start Options
-
-<Tabs>
-  <TabItem value="optimize" label="Optimize Content" default>
-
-```bash
-# Optimize Your Content
-1. Check content-query match
-2. Create internal links
-3. Get SEO optimization tips
-```
-
-[Start Optimizing →](./workflows/analyzing-query-match.md)
-  </TabItem>
-  <TabItem value="social" label="Social Media">
-
-```bash
-# Create Social Content
-1. Generate LinkedIn posts
-2. Create Twitter threads
-3. Build content buckets
-```
-
-[Start Creating →](./workflows/create-social-media-posts.md)
-  </TabItem>
-  <TabItem value="product" label="Product Content">
-
-```bash
-# Enhance Product Content
-1. Write SEO descriptions
-2. Generate product highlights
-3. Build internal links
-```
-
-[Start Writing →](./workflows/create-product-description.md)
-  </TabItem>
-</Tabs>
-
-## Explore Our Tools
-
-### 🎯 Core Features
-
-* [Getting Started Guide](./getting-started.md) - Your first steps with Agent WordLift
-* [Tips & Best Practices](./tips.md) - Get the most out of the AI
-* [Feature Highlights](./highlights.md) - What makes Agent WordLift special
-* [Tools](./tools.md) - Architecture and tool-family overview of Agent WordLift's 20+ specialized tools
-* [Prompt Library](./prompt-reference.md) - Ready-to-use prompts
-
-### 🛠️ Popular Workflows
-
-<div className="container">
-<div className="row">
-<div className="col col--6">
-
-#### Content Strategy
-
-* [Rankings Drop Audit](./workflows/rankings-drop-audit.md) <span className="badge badge--success">New: Feb 2026</span>
-* [Keyword Research](./workflows/keyword-discovery.md)
-* [GSC Integration](./workflows/google-search-console.md)
-* [Enhanced Entity Research](./workflows/enhanced-entity-research.md)
-* [Instagram Indexing Analysis](./workflows/instagram-indexing-analysis.md)
-* [Reddit Content Research](./workflows/research-content-ideas.md)
-* [Newsletter Ideas](./workflows/ideas-for-newsletters.md)
-* [Local SEO Analysis](./workflows/local-seo-analysis.md)
-
-</div>
-<div className="col col--6">
-
-#### Content Optimization
-
-* [Content Quality Evaluation](./workflows/content-evaluation.md)
-* [Query Match Analysis](./workflows/analyzing-query-match.md)
-* [Internal Linking](./workflows/create-internal-links.md)
-* [Authorship Markup](./workflows/adding-authorship-markup.md)
-* [Cannibalization Prevention](./workflows/keyword-cannibalization.md)
-
-</div>
-</div>
-</div>
-
-### 🎨 Content Creation
-
-<div className="container">
-<div className="row">
-<div className="col col--6">
-
-#### Product Content
-
-* [Product Descriptions](./workflows/create-product-description.md)
-* [FAQs Generation](./workflows/faq.md)
-
-</div>
-<div className="col col--6">
-
-#### Social Media
-
-* [Social Posts](./workflows/create-social-media-posts.md)
-* [Content Buckets](./workflows/create-social-media-content-buckets.md)
-
-</div>
-</div>
-</div>
-
-## Extended Features
-
-<div className="container">
-<div className="row">
-<div className="col col--4">
-
-### 🔌 Integrations
-
-* [Available Integrations](./integrations.md)
-* [Data Privacy & Security](./data-privacy-and-security.md)
-
-</div>
-<div className="col col--4">
-
-### 📚 Resources
-
-* [FAQ](./faq.md)
-* [Workflows](./workflows.md)
-
-</div>
-<div className="col col--4">
-
-### 💡 Support
-
-* [Getting Help](./getting-started.md#getting-help)
-* [Community](https://wordlift.io/community)
-
-</div>
-</div>
-</div>
-
-:::note Development Status
-Agent WordLift is constantly evolving. While it's already powerful, we're always working to make it better. Remember to verify critical information and use it as a smart assistant rather than a replacement for human judgment.
-:::
-
----
-
-🎮 **Ready to supercharge your SEO?**
-[Get started with your first optimization →](./getting-started.md)
-
-Need help? [Check our FAQ](./faq.md) or [drop us a line](mailto:support@wordlift.io) 💌
+The agent can make mistakes. Check important numbers and claims before you act on them.

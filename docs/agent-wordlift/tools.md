@@ -9,6 +9,8 @@ Agent WordLift gives SEO, content, and technical teams access to **20+ specializ
 
 This page explains how Agent WordLift tools are organized and how they fit into the WordLift platform architecture.
 
+For the capabilities available in the dashboard, the data each one needs, and the agent's limits, see [Capabilities and limits](./capabilities-and-limits.md).
+
 For ready-to-use prompts, see the [Prompt Library](./prompt-reference.md).
 
 For end-to-end recipes, see [Workflows](./workflows.md).
@@ -37,7 +39,7 @@ A single workflow can combine multiple tools. For example, a rankings drop audit
 | Data source | A connected source of evidence used by one or more tools, such as Google Search Console, Google Analytics, Google Ads, a sitemap, Botify data, or the WordLift Knowledge Graph. |
 | Workflow | A repeatable process that combines multiple tools to complete an SEO, content, or marketing task. |
 | Prompt Library | The canonical place for ready-to-use prompts that activate Agent WordLift capabilities. |
-| Integration surface | The place where tools are accessed, such as Agent WordLift UI, WordLift CLI, MCP, API, Zapier, Power Automate, or Google Sheets. |
+| Integration surface | The place where tools are accessed, such as the agent in the WordLift dashboard, WordLift CLI, MCP, API, Zapier, Power Automate, or Google Sheets. |
 
 ## Tool Families
 
@@ -69,11 +71,7 @@ Agent WordLift connects Google Search Console (impressions, clicks, queries, pag
 
 In practice, this means teams can trace a visibility change in search results to downstream user behavior and business outcomes, instead of reviewing the two data sources separately.
 
-### How to Configure GSC and GA
-
-- Connect Google Search Console as a WordLift data source from the WordLift Dashboard.
-- Connect Google Analytics as a WordLift data source from the WordLift Dashboard.
-- For the dashboard setup flow and API-based connector options, see [Data Sources: OAuth2 Connections](https://docs.wordlift.io/knowledge-graph/data-sources-oauth2/).
+To connect Search Console and Google Analytics to a graph, see [Get started](./getting-started.md#2-connect-search-console-and-google-analytics).
 
 ### Keyword and Search Demand
 
