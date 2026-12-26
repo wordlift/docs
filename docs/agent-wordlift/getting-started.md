@@ -1,56 +1,66 @@
 ---
-title: 🚀 Getting Started
+title: Get started with the agent
+sidebar_label: 🚀 Get started
 sidebar_position: 1
+description: Open the agent in the WordLift dashboard on one of your knowledge graphs, connect Google Search Console and Google Analytics, and ask your first question. No API key needed.
 ---
 
-This guide will walk you through the initial steps of using **WordLift AI SEO Agent**, your AI-powered SEO companion.
+# Get started with the agent
 
-## 1. Getting Started:
+The agent works in the WordLift dashboard, on one of your knowledge graphs. You sign in to the dashboard as usual: there is no API key to copy. In a few minutes you can ask it your first question.
 
-- **Sign Up:** Head over to the WordLift website and [create a free account](https://wordlift.io/pricing/). A payment method is required to activate the 14-day free trial.
+**Before you start, you need:**
 
-- **Connect Your Website:** Follow the on-screen instructions in the dashboard to connect the WordLift key to your website. This will allow the agent to analyze your website's content and structure.
+- a WordLift account on a plan that includes Agent WordLift (see [Which plans include it](./index.md#which-plans-include-it));
+- at least one knowledge graph. If you don't have one yet, see [Create a knowledge graph](/knowledge-graph/create-a-knowledge-graph/).
 
-- **Build Your Knowledge Graph:** Consider building a Knowledge Graph for more comprehensive insights. This can be done manually or by leveraging WordLift's automated tools like the [Product Knowledge Graph builder](https://docs.wordlift.io/product-knowledge-graph-builder/introduction/), the [WordPress plugin](https://docs.wordlift.io/wordpress-plugin/), or the [WordLift Cloud](https://docs.wordlift.io/cloud/). A Knowledge Graph connects relevant entities and concepts related to your website's content, providing valuable context for the AI.
+## Open the agent on a graph {#open-the-agent}
 
-## 2. Exploring the Agent's Functionalities:
+1. Sign in at [my.wordlift.io](https://my.wordlift.io).
+2. Pick a knowledge graph in the graph selector at the top of the page.
+3. Select **Agent** in the menu. You can also select **Open the SEO Agent** on Home.
 
-- **Set up your key:** To start using the AI SEO Agent, go to [agent.wordlift.io](http://agent.wordlift.io) and enter your WordLift key in the “Settings panel”.
+The agent opens on the graph you picked. The pill at the top ("Scoped to ‹your site›") shows which graph it reads. To work on another graph, pick it in the graph selector.
 
-![image](images/agent-wordlift-set-up-your-key.gif)
+<img src={require('./images/agent-wordlift-workspace.png').default} alt="The first screen of the agent: starter prompts under Try asking, and prompts to connect Search Console and Google Analytics" width="720" />
 
-- **Explore Queries:** Uncover the hidden potential of search queries. Understand how users search for topics related to your content and discover keywords you may want to target. Start simple and ask to the SEO Agent to:
+<a id="2-connect-search-console-and-google-analytics"></a>
 
-```md className=wlx-send-to-agent
-Analyze the query "semantic SEO" on google.com
-```
+## Connect your data {#connect-data}
 
-or
+Connect Google Search Console and Google Analytics to get answers about your own clicks, queries, rankings and traffic. If one is missing, the agent says so on its first screen, for example "Search Console isn't connected, so the agent can't see clicks, queries and rankings."
 
-```md className=wlx-send-to-agent
-Show me the entity gap between "linked data" and https://wordlift.io/blog/en/entity/linked-data/
-```
+1. Select **Connect Search Console** or **Connect Analytics** on the agent's first screen. Both open the graph's **Data Sources** page.
+2. Select **Connect** on Google Search Console or Google Analytics, and allow access in Google's consent screen.
+3. Pick the site (Search Console) or the property (Google Analytics) the graph should use.
+4. Go back to **Agent** and start a new conversation. New starter prompts appear for the data you connected.
 
-- **Create Content:** Leverage your website content for new article creation: As mentioned, ask the Agent to:
+A data source counts as connected only once its site or property is picked. For details on each connector, see [Data Sources: OAuth2 Connections](/knowledge-graph/data-sources-oauth2/).
 
-```md className=wlx-send-to-agent
-Search the website for "the impact of blockchain technology on finance."
-Analyze the entities associated with this query.
-Generate an outline for a new, informative article based on the combined insights.
-```
+You can skip this step and come back later: without these sources, the agent can still read your knowledge graph, search the web, analyze search results and evaluate pages.
 
- This will allow the Agent to analyze your website's content related to blockchain and finance, analyze the entities behind the top-ranking results on Google, and use all of this information to generate a new, informative article.
+## Ask your first question {#ask-your-first-question}
 
-- **Expand Existing Content:** Enhance your existing content by automatically identifying and suggesting relevant entities that can be integrated seamlessly. This can improve the depth and context of your content, making it more engaging for readers and search engines. It is as simple as asking to:
+1. Pick one of the prompts under **Try asking**, or type your own question in the box at the bottom. A starter prompt only fills the box: edit it if you like.
+2. Press **Enter** to send. Use **Shift+Enter** for a new line.
+3. Watch the steps appear as the agent works, for example "Querying Search Console". Select **Stop** (or press **Esc**) to stop it at any time.
 
-```md className=wlx-send-to-agent
-Expand the content on https://wordlift.io/ by integrating entities like Google and Semantic Web.
-```
+Good first questions:
 
-:::info
-At the moment we are **not able to support Chinese language** for some of the Agent tasks that require analysing texts or queries.
+- "What data do you have access to for this site? Which sources are connected, and what is missing?"
+- "What analyses and audits can you run for this site that I could present?"
+- With Search Console connected: "Take my top 10 Search Console queries of the last 3 months: does an AI Overview or AI Mode cite my site for each?"
+
+:::note
+The messages you send count against your plan's monthly allowance of agent requests. See [Check your usage](./use-the-agent.md#check-your-usage).
 :::
 
-## Getting help
+## Next steps {#next-steps}
 
-Need assistance? Reach out to the WordLift team via [support@wordlift.io](mailto:support@wordlift.io) or check the [Agent WordLift FAQ](./faq.md).
+- [Use the agent](./use-the-agent.md): manage and share conversations, and use the agent from other dashboard pages.
+- [Workflows](./workflows.md): step-by-step recipes, such as a [rankings drop audit](./workflows/rankings-drop-audit.md).
+- [Capabilities and limits](./capabilities-and-limits.md): what the agent can do, with example questions.
+
+## Getting help {#getting-help}
+
+Need assistance? Write to [support@wordlift.io](mailto:support@wordlift.io) or see the [FAQ](./faq.md).
