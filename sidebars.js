@@ -8,6 +8,7 @@ const agentWordLiftWorkflowItems = [
   "agent-wordlift/workflows/keyword-cannibalization",
   "agent-wordlift/workflows/google-search-console",
   "agent-wordlift/workflows/rankings-drop-audit",
+  "agent-wordlift/workflows/ai-visibility-analysis",
   "agent-wordlift/workflows/research-content-ideas",
   "agent-wordlift/workflows/enhanced-entity-research",
   "agent-wordlift/workflows/create-social-media-posts",
@@ -30,19 +31,10 @@ const agentWordLiftSidebarItems = [
   {
     type: "doc",
     id: "agent-wordlift/index",
-    label: "Overview"
+    label: "🤖 Overview"
   },
   "agent-wordlift/getting-started",
   "agent-wordlift/use-the-agent",
-  "agent-wordlift/capabilities-and-limits",
-  "agent-wordlift/data-privacy-and-security",
-  "agent-wordlift/prompt-reference",
-  "agent-wordlift/integrations",
-  {
-    type: "doc",
-    id: "agent-wordlift/tools",
-    label: "🧰 Tools",
-  },
   {
     type: "category",
     label: "🛠️ Workflows",
@@ -52,6 +44,15 @@ const agentWordLiftSidebarItems = [
     },
     items: agentWordLiftWorkflowItems,
   },
+  "agent-wordlift/prompt-reference",
+  "agent-wordlift/capabilities-and-limits",
+  {
+    type: "doc",
+    id: "agent-wordlift/tools",
+    label: "🧰 Tools",
+  },
+  "agent-wordlift/data-privacy-and-security",
+  "agent-wordlift/integrations",
   "agent-wordlift/faq",
 ];
 

@@ -1,7 +1,8 @@
 ---
-title: 📋 Capabilities and limits
-sidebar_position: 3
-description: Reference for what the agent in the WordLift dashboard can do, the data each capability needs, its limits, and the messages it can show.
+title: Capabilities and limits
+sidebar_label: 📋 Capabilities and limits
+sidebar_position: 6
+description: What the agent in the WordLift dashboard can do, with example questions, the data each capability needs, its limits, and what to do about each message it can show.
 toc_min_heading_level: 2
 toc_max_heading_level: 2
 ---
@@ -10,73 +11,120 @@ toc_max_heading_level: 2
 
 This page lists what the agent in the WordLift dashboard can do, the data each capability needs, its limits, and the messages you can see. For how the tools behind these capabilities are organized, see [Tools](./tools.md).
 
-## Capabilities
+## Capabilities {#capabilities}
 
-The agent picks the tools it needs for each question. While it works, each step shows a name such as "Querying Search Console".
+You don't pick tools: ask your question, and the agent chooses the tools it needs. While it works, each step shows a name, listed below under **Steps you may see**.
 
-| Capability | What it covers | Data it needs | Steps you may see |
+| Capability | Try asking | Data it needs | Go further |
 | --- | --- | --- | --- |
-| Search performance | Clicks, impressions, queries, pages, rankings and drops | Google Search Console connected to the graph | Querying Search Console, Listing the Search Console properties, Checking Search Console |
-| Traffic and engagement | Sessions, engagement, conversions, traffic from AI assistants | Google Analytics connected to the graph | Querying Google Analytics, Checking Google Analytics |
-| Knowledge graph | Entities, entity gaps, where entities came from, internal linking, structured data | The selected knowledge graph | Searching the knowledge graphs, Resolving entities, Reading where the graph's entities came from, Running entity gap analysis, Extracting structured data |
-| Graph updates | Changes to entities in the knowledge graph | The selected knowledge graph | Updating the knowledge graph |
-| SERP and AI search | Who ranks for a query, AI Overviews and the sources they cite, Google AI Mode, AI shopping results, fan-out queries | A query, and optionally a country and language | Analyzing SERP, Checking AI Overviews, Asking Google AI Mode, Analyzing AI shopping results, Fanning out the query |
-| Keywords and demand | Keyword ideas, seasonality | A topic or seed keyword | Suggesting keywords, Reading Google Trends |
-| Content evaluation | Page quality, match with a query, fact-checking | A URL or a text | Evaluating content quality, Evaluating the page content, Checking the facts, Analyzing the text |
-| Authority | Domain and brand authority | A domain or a brand | Checking domain authority, Checking brand authority |
-| Local SEO | Google Business Profile, Local Pack, local rankings, business questions and answers | A business name and location | Analyzing the Business Profile, Analyzing the Local Pack, Tracking business rankings, Analyzing Business questions and answers |
-| Community research | Reddit discussions on a topic | A topic | Analyzing Reddit |
-| Web research | Searching the web, your site and the Google Knowledge Graph; reading pages | A question or a URL | Searching the web, Reading a web page, Searching the website, Searching recent pages, Searching the Google Knowledge Graph, Looking up the Google Knowledge Graph |
-| Monitor | The graph's Monitor status report | Monitor turned on for the graph | Reading the Monitor report |
-| Writing and reports | Drafts, outlines, author markup, diagrams, charts and downloadable reports | Depends on the question | Writing a paragraph, Creating the author markup, Drawing the diagram |
+| **Search performance** | "Which pages lost the most clicks in the last 28 days?" | Google Search Console | [Rankings drop audit](./workflows/rankings-drop-audit.md), [Search Console](./workflows/google-search-console.md) |
+| **Traffic and engagement** | "How much traffic did AI assistants send us in the last 60 days?" | Google Analytics | [AI visibility](./workflows/ai-visibility-analysis.md) |
+| **Knowledge graph** | "Which entities are missing from my page about ‹topic›?" | The selected graph | [Entity research](./workflows/enhanced-entity-research.md), [Internal links](./workflows/create-internal-links.md) |
+| **SERP and AI search** | "Does an AI Overview cite my site for ‹query›?" | A query | [AI visibility](./workflows/ai-visibility-analysis.md) |
+| **Keywords and demand** | "Suggest keywords around ‹topic› and show their seasonality." | A topic | [Keyword discovery](./workflows/keyword-discovery.md), [Cannibalization](./workflows/keyword-cannibalization.md) |
+| **Content evaluation** | "Evaluate how well ‹URL› matches the query ‹query›." | A URL or a text | [Content quality](./workflows/content-evaluation.md), [Query match](./workflows/analyzing-query-match.md) |
+| **Authority** | "How does ‹domain› compare on domain authority?" | A domain or brand | – |
+| **Local SEO** | "Analyze the Google Business Profile of ‹business› in ‹city›." | A business name and location | [Local SEO](./workflows/local-seo-analysis.md), [Local SEO tools](./workflows/local-seo-tools-guide.md) |
+| **Community research** | "What do people on Reddit ask about ‹topic›?" | A topic | [Reddit research](./workflows/research-content-ideas.md) |
+| **Web research** | "Read ‹URL› and summarize what it says about ‹topic›." | A question or a URL | – |
+| **Monitor** | "Summarize this graph's Monitor status report." | [Monitor](/monitor/) turned on for the graph | – |
+| **Writing and reports** | "Draft five LinkedIn posts from ‹URL›." | Depends on the question | [Social posts](./workflows/create-social-media-posts.md), [Product descriptions](./workflows/create-product-description.md) |
+| **Graph updates** | "Add this JSON-LD to the knowledge graph: …" | The selected graph | [Authorship markup](./workflows/adding-authorship-markup.md) |
 
-To check which sources the agent can use for your graph, ask: "What data do you have access to for this site? Which sources are connected, and what is missing?"
+Not sure what the agent can see for your graph? Ask: "What data do you have access to for this site? Which sources are connected, and what is missing?"
 
-## Data sources
+<details>
+<summary>Steps you may see, by capability</summary>
+
+- **Search performance:** Querying Search Console, Listing the Search Console properties, Checking Search Console
+- **Traffic and engagement:** Querying Google Analytics, Checking Google Analytics
+- **Knowledge graph:** Searching the knowledge graphs, Resolving entities, Reading where the graph's entities came from, Running entity gap analysis, Extracting structured data
+- **SERP and AI search:** Analyzing SERP, Checking AI Overviews, Asking Google AI Mode, Analyzing AI shopping results, Fanning out the query
+- **Keywords and demand:** Suggesting keywords, Reading Google Trends
+- **Content evaluation:** Evaluating content quality, Evaluating the page content, Checking the facts, Analyzing the text
+- **Authority:** Checking domain authority, Checking brand authority
+- **Local SEO:** Analyzing the Business Profile, Analyzing the Local Pack, Tracking business rankings, Analyzing Business questions and answers
+- **Community research:** Analyzing Reddit
+- **Web research:** Searching the web, Reading a web page, Searching the website, Searching recent pages, Searching the Google Knowledge Graph, Looking up the Google Knowledge Graph
+- **Monitor:** Reading the Monitor report
+- **Writing and reports:** Writing a paragraph, Creating the author markup, Drawing the diagram
+- **Graph updates:** Updating the knowledge graph
+
+</details>
+
+## Data sources {#data-sources}
 
 | Source | How to connect | Without it |
 | --- | --- | --- |
-| Knowledge graph | Always available: the agent reads the graph selected in the dashboard. | – |
-| Google Search Console | The graph's **Data Sources** page, with a site picked. See [Get started](./getting-started.md#2-connect-search-console-and-google-analytics). | The agent can't see clicks, queries and rankings. Starter prompts that need it are hidden. |
-| Google Analytics | The graph's **Data Sources** page, with a property picked. | The agent can't see traffic and engagement. Starter prompts that need it are hidden. |
+| Knowledge graph | Always available: the graph selected in the dashboard. | – |
+| Google Search Console | The graph's **Data Sources** page, with a site picked. See [Connect your data](./getting-started.md#connect-data). | No clicks, queries or rankings. |
+| Google Analytics | The graph's **Data Sources** page, with a property picked. See [Connect your data](./getting-started.md#connect-data). | No traffic or engagement. |
 | Web and search results | Always available. | – |
 
-The dashboard doesn't connect Google Business Profile. Local SEO tools look up a business by its name and location, so they don't need that connection.
+Starter prompts that need a missing source are hidden. The dashboard doesn't connect Google Business Profile: Local SEO tools look up a business by its name and location, so they don't need that connection.
+
+Some tools and sources, such as Google Ads or Botify data, are available only through [Integrations](./integrations.md) (MCP, API, CLI), not in the dashboard.
 
 ## Limits {#limits}
 
 | Limit | Details |
 | --- | --- |
 | Plan | Agent WordLift is not included in starter plans. |
-| Monthly requests | Each plan has a monthly allowance of agent requests. Usage shows at the top of the agent. When it is used up, you can't send messages until it resets. |
-| One graph at a time | A conversation belongs to one graph and reads only that graph's data. Conversations and their context don't move to another graph. |
-| Run time | A run stops after 10 minutes, also when it goes on in the background after you leave the page or close the side panel. |
-| Questions from the agent | The agent can pause a run to ask you something, at most twice per question you send. |
-| Editing | You can't edit a sent message or regenerate an answer in place. **Edit as new** starts a new conversation instead. |
-| File upload | You can't upload files to the agent. Paste text or give a URL instead. |
-| File links | Links to files and images the agent created expire. Older files can show "This file is no longer available." |
+| Monthly requests | Each plan has a monthly allowance of agent requests. When it is used up, you can't send messages until it resets. See [Check your usage](./use-the-agent.md#check-your-usage). |
+| One graph at a time | A conversation belongs to one graph and reads only that graph's data. Conversations don't move to another graph. |
+| Run time | The agent stops working on a question after 10 minutes, also when it works in the background. |
+| Questions from the agent | The agent asks you at most two questions per message you send. |
+| Editing | You can't edit a sent message or regenerate an answer. **Edit as new** starts a new conversation instead. |
+| File upload | You can't upload files. Paste the text or give a URL instead. |
+| File links | Links to files and images the agent created expire. |
 | Share links | Only people signed in to WordLift can open a share link. |
 | Older conversations | Conversations from agent.wordlift.io are not imported. See [Manage conversations](./use-the-agent.md#manage-conversations). |
 | Language | Some analyses of texts and queries don't support Chinese. |
-| Accuracy | The agent can make mistakes. Check important numbers and claims. |
 
-## Messages you may see
+:::caution Check the answers
+The agent can make mistakes. Each answer shows the steps the agent took, so you can see where its numbers came from. Check important numbers and claims before you act on them.
+:::
 
-| Message | What it means | What to do |
-| --- | --- | --- |
-| Agent WordLift isn't in your plan | The plan of the graph's account doesn't include the agent. | Select **See plans** to upgrade. |
-| You've reached your agent request limit | The monthly allowance is used up. | Wait for the reset date shown, or select **See plans**. |
-| Search Console isn't connected, so the agent can't see clicks, queries and rankings | No Search Console site is connected to the graph. | Select **Connect Search Console** and pick a site. |
-| Analytics isn't connected, so the agent can't see traffic and engagement | No Google Analytics property is connected to the graph. | Select **Connect Analytics** and pick a property. |
-| The agent needs your input | The agent paused to ask you something. | Select an option or type a reply. |
-| Stopped by you | You stopped the run. | Select **Ask again** to put the question back in the box, then send it. |
-| Couldn't finish this answer. | The run failed, or it reached the 10-minute limit. | Select **Ask again** to put the question back in the box, then send it. For a long task, split it into smaller questions. If it keeps failing, write to [support@wordlift.io](mailto:support@wordlift.io). |
-| Reconnecting… | The connection dropped. The run goes on. | Wait: the answer continues where it was. |
-| Connection lost | The agent couldn't reconnect. | Select **Reconnect**. |
-| The agent isn't available right now | The agent can't be reached. | Select **Retry**, or try again later. |
-| Your session has expired | You were signed out. | Select **Sign in again**. |
-| You don't have access to the agent for this graph | Your account can't use the agent on this graph. | Ask an administrator of this graph for access, or pick another graph. |
-| This conversation isn't available for this graph | The conversation was deleted or belongs to another graph. | Select **New conversation**. |
-| This conversation no longer exists. | You tried to rename, delete, share or stop sharing a conversation that was already deleted. | No action needed. |
-| This file is no longer available. | The link to a file or image expired. | Ask the agent to create it again. |
-| This link no longer works. | A share link was turned off, or its conversation was deleted. | Ask the owner for a new link. |
+## Messages you may see {#messages}
+
+### Plan and usage
+
+| Message | What to do |
+| --- | --- |
+| Agent WordLift isn't in your plan | The plan of the graph's account doesn't include the agent. Select **See plans**. |
+| You've reached your agent request limit | Wait for the reset date shown, or select **See plans**. |
+| Search Console isn't connected, so the agent can't see clicks, queries and rankings | Select **Connect Search Console** and pick a site. |
+| Analytics isn't connected, so the agent can't see traffic and engagement | Select **Connect Analytics** and pick a property. |
+
+### While the agent works
+
+| Message | What to do |
+| --- | --- |
+| The agent needs your input | Select an option or type a reply. See [Answer the agent's questions](./use-the-agent.md#answer-questions). |
+| Stopped by you | Select **Ask again** to put the question back in the box, then send it. |
+| Couldn't finish this answer. | The run failed or hit the 10-minute limit. Select **Ask again**; for a long task, split it into smaller questions. |
+| Reconnecting… | Wait: the agent keeps working and the answer continues. |
+| Connection lost | Select **Reconnect**. |
+
+### Access and connection
+
+| Message | What to do |
+| --- | --- |
+| The agent isn't available right now | Select **Retry**, or try again later. |
+| Your session has expired | Select **Sign in again**. |
+| You don't have access to the agent for this graph | Ask an administrator of this graph for access, or pick another graph. |
+
+### Conversations and files
+
+| Message | What to do |
+| --- | --- |
+| This conversation isn't available for this graph | It was deleted or belongs to another graph. Select **New conversation**. |
+| This conversation no longer exists. | It was deleted before your rename, delete or share. No action needed. |
+| This file is no longer available. | The file's link expired. Ask the agent to create the file again. |
+| This link no longer works. | The share link was turned off or the conversation deleted. Ask the owner for a new link. |
+
+If a message keeps coming back, write to [support@wordlift.io](mailto:support@wordlift.io).
+
+## Next steps {#next-steps}
+
+Pick a capability above and follow its workflow, or browse the [Prompt Library](./prompt-reference.md) for more questions to ask.

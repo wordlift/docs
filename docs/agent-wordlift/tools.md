@@ -1,149 +1,116 @@
 ---
-title: 🧰 Tools
-sidebar_position: 6
+title: Tools
+sidebar_label: 🧰 Tools
+sidebar_position: 7
+description: How Agent WordLift's 20+ specialized tools are organized into tool families, how they use your knowledge graph, and where each one is available.
 toc_min_heading_level: 2
-toc_max_heading_level: 2
+toc_max_heading_level: 3
 ---
 
-Agent WordLift gives SEO, content, and technical teams access to **20+ specialized tools** for search analysis, analytics, knowledge graph research, content optimization, local SEO, content generation, and automation.
+# Tools
 
-This page explains how Agent WordLift tools are organized and how they fit into the WordLift platform architecture.
+Agent WordLift gives SEO, content and technical teams **20+ specialized tools** for search analysis, analytics, knowledge graph research, content optimization, local SEO, content generation and automation. This page explains how those tools are organized.
 
-For the capabilities available in the dashboard, the data each one needs, and the agent's limits, see [Capabilities and limits](./capabilities-and-limits.md).
+**Related pages**
 
-For ready-to-use prompts, see the [Prompt Library](./prompt-reference.md).
+- [Capabilities and limits](./capabilities-and-limits.md): what the agent in the dashboard can do, the data each capability needs, and its limits.
+- [Prompt Library](./prompt-reference.md): ready-to-use prompts.
+- [Workflows](./workflows.md): step-by-step recipes that combine several tools.
+- [Integrations](./integrations.md): MCP, CLI, API and automation setup.
 
-For end-to-end recipes, see [Workflows](./workflows.md).
+## How the tools fit together {#how-tools-fit}
 
-For MCP, CLI, API, and automation setup, see [Integrations](./integrations.md).
+The agent has two parts:
 
-## How tools fit into Agent WordLift
+- **Your knowledge graph** remembers facts about your site: entities, relationships, structured data, search signals and where each fact came from.
+- **The AI** reads your question, picks the tools it needs, gathers the evidence and writes the answer.
 
-Agent WordLift is built on a dual-stack architecture:
+One question can use several tools. For example, a [rankings drop audit](./workflows/rankings-drop-audit.md) can combine Search Console data, Google Analytics, query analysis, entity analysis, content evaluation and internal linking suggestions.
 
-- **Knowledge Graph / Memory Layer**
-- **Agentic AI Layer**
-
-The Knowledge Graph / Memory Layer stores entities, relationships, structured data, search signals, provenance, and reusable context.
-
-The Agentic AI Layer uses specialized tools to retrieve evidence, analyze content, reason over entities, generate outputs, validate claims, and automate SEO workflows.
-
-A single workflow can combine multiple tools. For example, a rankings drop audit can use Google Search Console analysis, analytics signals, query analysis, entity analysis, content evaluation, and internal linking recommendations.
-
-## Terms and Concepts
+## Terms {#terms}
 
 | Term | Meaning |
 | --- | --- |
-| Tool | A specific callable capability Agent WordLift can use to perform a task. |
-| Tool family | A group of related tools, such as Search Performance, Content Optimization, Knowledge Graph Research, or Local SEO. |
-| Data source | A connected source of evidence used by one or more tools, such as Google Search Console, Google Analytics, Google Ads, a sitemap, Botify data, or the WordLift Knowledge Graph. |
-| Workflow | A repeatable process that combines multiple tools to complete an SEO, content, or marketing task. |
-| Prompt Library | The canonical place for ready-to-use prompts that activate Agent WordLift capabilities. |
-| Integration surface | The place where tools are accessed, such as the agent in the WordLift dashboard, WordLift CLI, MCP, API, Zapier, Power Automate, or Google Sheets. |
+| Tool | One thing the agent can do, such as querying Search Console or checking an AI Overview. |
+| Tool family | A group of related tools, such as Search performance or Local SEO. |
+| Step | One tool call while the agent works, shown by name, for example "Querying Search Console". |
+| Run | All the steps the agent takes to answer one message. |
+| Data source | A source of evidence a tool reads, such as Google Search Console, Google Analytics or your knowledge graph. |
+| Context chip | In the dashboard's side panel, an item sent with your message, such as the graph or the page you are on. |
+| Agent request | The unit of your plan's monthly allowance. See [Check your usage](./use-the-agent.md#check-your-usage). |
+| Workflow | A repeatable process that combines several tools for an SEO, content or marketing task. |
+| Integration surface | Where you use the tools: the agent in the WordLift dashboard, MCP, the API, the CLI, Zapier, Power Automate or Google Sheets. |
 
-## Tool Families
+## Tool families {#tool-families}
 
-The sections below describe high-level tool families. They are not the full list of individual tools.
+The families below give the big picture, not the full list of tools. Not every tool is available everywhere: some tools and data sources, such as Google Ads or Botify data, are available only through [Integrations](./integrations.md), not in the dashboard. For what the agent in the dashboard can use, see [Capabilities and limits](./capabilities-and-limits.md#data-sources).
 
-For the full prompt inventory, use the [Prompt Library](./prompt-reference.md).
+### Search performance {#search-performance}
 
-### Search Performance
+How pages and queries perform in organic search: Search Console analysis, query performance, CTR, ranking movement, Google Discover and new opportunities.
 
-Tools for understanding how pages, queries, and search opportunities perform across organic search.
+Try it: [Google Search Console workflow](./workflows/google-search-console.md).
 
-Typical capabilities include Google Search Console analysis, query performance, CTR analysis, ranking movement, Google Discover analysis, and opportunity discovery.
+### AI visibility {#ai-visibility}
 
-### AI Visibility
+How your content appears in AI search: whether a query triggers a Google AI Overview, which sources AI answers cite, what Google AI Mode answers, and which products and brands appear in AI shopping results.
 
-Tools for understanding how content appears across AI-powered search surfaces and generative answers.
+Try it: [AI visibility analysis](./workflows/ai-visibility-analysis.md).
 
-Typical capabilities include checking whether a query triggers a Google AI Overview, inspecting the sources cited in AI-generated answers, interrogating Google AI Mode (SGE) for conversational responses, and analyzing AI Shopping results to see which products and brands surface.
+### Traffic and engagement {#traffic-and-engagement}
 
-### Analytics and Engagement
+What happens after the click: Google Analytics analysis, landing page engagement, qualified traffic and traffic from AI assistants.
 
-Tools for connecting search visibility with post-click behavior and business outcomes.
+With both Search Console and Google Analytics connected, the agent can follow a change in search results through to visits and conversions in one answer, instead of you comparing two reports. To connect them, see [Connect your data](./getting-started.md#connect-data).
 
-Typical capabilities include Google Analytics analysis, landing page engagement analysis, qualified traffic analysis, and combined GSC + GA investigations.
+### Keywords and demand {#keywords-and-demand}
 
-### How GSC and GA Work Together
+Discovering and mapping search demand: keyword suggestions, intent grouping, Google Trends, Google Ads insights and cannibalization.
 
-Agent WordLift connects Google Search Console (impressions, clicks, queries, pages, and CTR) with Google Analytics (sessions, engagement, and conversion-oriented behavior) to diagnose cause and impact in one workflow.
+Try it: [Keyword discovery](./workflows/keyword-discovery.md).
 
-In practice, this means teams can trace a visibility change in search results to downstream user behavior and business outcomes, instead of reviewing the two data sources separately.
+### Knowledge graph and entities {#knowledge-graph-and-entities}
 
-To connect Search Console and Google Analytics to a graph, see [Get started](./getting-started.md#2-connect-search-console-and-google-analytics).
+Entities, relationships and topical coverage: entity extraction, entity gap analysis, entity lookup, company and person research, and knowledge graph search.
 
-### Keyword and Search Demand
+Try it: [Enhanced entity research](./workflows/enhanced-entity-research.md).
 
-Tools for discovering, expanding, clustering, and mapping search demand.
+### Content evaluation {#content-evaluation}
 
-Typical capabilities include keyword suggestions, keyword discovery, intent grouping, Google Trends analysis, Google Ads insights, and cannibalization analysis.
+Whether content is useful, complete and matches search intent: content quality, query match, SEO score, readability, internal linking opportunities and page differentiation.
 
-### Knowledge Graph and Entity Intelligence
+Try it: [Content quality evaluation](./workflows/content-evaluation.md).
 
-Tools for analyzing entities, relationships, topical coverage, and Knowledge Graph context.
+### Fact-checking {#fact-checking}
 
-Typical capabilities include entity extraction, entity gap analysis, enhanced entity lookup, corporate intelligence research, person entity research, relationship mapping, and Knowledge Graph retrieval.
+Reducing factual risk: finding claims, checking them, spotting missing citations and suggesting safer wording.
 
-### Content Evaluation and Optimization
+### Content generation {#content-generation}
 
-Tools for evaluating whether content is useful, complete, trustworthy, and aligned with search intent.
+Writing with search signals, entities and knowledge graph context: content expansion, new content, meta titles and descriptions, product descriptions, FAQs, social posts, content buckets and newsletters.
 
-Typical capabilities include content quality evaluation, query-match analysis, SEO score analysis, readability checks, internal linking opportunities, and page differentiation.
+Try it: [Product descriptions](./workflows/create-product-description.md) or [social media posts](./workflows/create-social-media-posts.md).
 
-### Fact-Checking and Trust
+### Local SEO {#local-seo}
 
-Tools for reducing factual risk and improving source quality.
+Local search visibility: Google Business Profile analysis, Local Pack analysis, business ranking tracking, local competitor comparison and questions and answers.
 
-Typical capabilities include claim detection, fact-checking, citation gap detection, factual risk analysis, and safer wording recommendations.
+Try it: [Local SEO analysis](./workflows/local-seo-analysis.md).
 
-### Content Generation
+### Community research {#community-research}
 
-Tools for generating and expanding content using search signals, entities, and Knowledge Graph context.
+Signals from outside your site: Reddit research, Instagram indexing, cross-platform content strategy and community-driven topics.
 
-Typical capabilities include content expansion, content creation, meta title and description generation, product descriptions, product highlights, FAQ generation, social posts, content buckets, newsletters, and multi-platform content adaptation.
+Try it: [Research using Reddit discussions](./workflows/research-content-ideas.md).
 
-### Local SEO
+### Technical SEO and structured data {#technical-seo}
 
-Tools for local search visibility and Google Business Profile analysis.
+Markup and machine-readability: markup audits, schema types, structured data validation, authorship markup and technical SEO checks.
 
-Typical capabilities include Google Business Profile analysis, Local Pack analysis, business ranking tracking, local competitor comparison, and Q&A analysis.
+Try it: [Authorship markup](./workflows/adding-authorship-markup.md).
 
-### Social, Community, and External Signals
+### Automation and integration {#automation}
 
-Tools for using external signals to identify content and visibility opportunities.
+Using the tools outside the dashboard: WordLift CLI, MCP, the Agent WordLift API, GraphQL queries on your knowledge graph, Zapier, Power Automate, Google Sheets, Looker Studio and batch processing.
 
-Typical capabilities include Reddit content research, Instagram indexing analysis, cross-platform content strategy, SERP monitoring, and community-driven topic discovery.
-
-### Technical SEO and Structured Data
-
-Tools for technical SEO, markup, schema, and machine-readability analysis.
-
-Typical capabilities include markup audits, schema type analysis, structured data validation, authorship markup, technical SEO health checks, and site performance analysis.
-
-### Automation and Integration
-
-Tools and integration surfaces that make Agent WordLift available inside developer, automation, and AI assistant workflows.
-
-Typical surfaces include WordLift CLI, MCP, Agent WordLift API, GraphQL queries on the WordLift Knowledge Graph, Zapier, Power Automate, Google Sheets, Looker Studio, and batch processing.
-
-See [Integrations](./integrations.md) for setup instructions.
-
-## Where to Find Prompts
-
-The [Prompt Library](./prompt-reference.md) is the canonical reference for ready-to-use prompts.
-
-Use the Prompt Library when you want to:
-
-- run a specific SEO or content task
-- understand which prompt to use for a capability
-- copy and adapt a prompt for Agent WordLift
-- explore the full set of user-facing Agent WordLift capabilities
-
-The Tools page explains architecture and capability organization.
-
-The Prompt Library explains how to run capabilities.
-
-The Workflows section explains how multiple tools combine in repeatable SEO and content processes.
-
-The Integrations section explains where and how tools can be accessed.
+Try it: [Integrations](./integrations.md).
