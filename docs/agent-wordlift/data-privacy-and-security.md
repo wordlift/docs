@@ -12,11 +12,11 @@ This page covers what the agent in the WordLift dashboard saves, who can see it,
 ## Saved conversations
 
 - **What is saved:** your messages, the agent's answers, the steps it took, its questions and your replies, your ratings, and the files, charts and images it created.
-- **Who can see them:** conversations are saved under your WordLift account and the graph they were started on. They are listed only for that account and graph, unless you share them.
+- **Who can see them:** conversations are saved under the WordLift account the graph belongs to, and listed only on the graph they were started on. People who can open that graph in the dashboard, including WordLift administrators who support your account, can see its conversations. People without access to the graph can read one only through a share link.
 - **How long:** a conversation is kept until you delete it.
 - **Deleting:** when you delete a conversation, WordLift stops any run still going, turns off its share link and deletes its messages and answers. Files the agent created are removed by a storage cleanup that runs later. You can't undo a deletion.
-- **Files:** files and images are stored with links that expire. After a link expires, the file shows "No longer available".
-- **Older conversations:** conversations from agent.wordlift.io stay there. They are not copied to the dashboard.
+- **Files:** files and images are stored with links that expire. After a link expires, the file shows "This file is no longer available."
+- **Older conversations:** conversations from agent.wordlift.io stay there. See [Manage conversations](./use-the-agent.md#manage-conversations).
 
 ## Share links
 
@@ -33,7 +33,7 @@ Treat a share link like the conversation itself: share it only with people who m
 
 ## Data Privacy switch
 
-The **Data Privacy** switch is at the top of the agent (in the side panel, under **⋯**). When it is on, the agent tries to anonymize personal data, such as names, in your latest message before reading it.
+The **Data Privacy** switch is at the top of the agent (in the side panel, under **⋯**), and it is on by default. When it is on, the agent tries to anonymize personal data, such as names, in your latest message before reading it.
 
 - **Best effort:** anonymizing can miss personal data.
 - **Only the message you are sending:** earlier messages in the conversation are not anonymized.

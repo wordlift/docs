@@ -50,14 +50,13 @@ The dashboard doesn't connect Google Business Profile. Local SEO tools look up a
 | Plan | Agent WordLift is not included in starter plans. |
 | Monthly requests | Each plan has a monthly allowance of agent requests. Usage shows at the top of the agent. When it is used up, you can't send messages until it resets. |
 | One graph at a time | A conversation belongs to one graph and reads only that graph's data. Conversations and their context don't move to another graph. |
-| Run time | A run stops after 10 minutes. |
-| Background runs | A run goes on when you leave the page or close the side panel, within the same 10 minutes. |
+| Run time | A run stops after 10 minutes, also when it goes on in the background after you leave the page or close the side panel. |
 | Questions from the agent | The agent can pause a run to ask you something, at most twice per question you send. |
 | Editing | You can't edit a sent message or regenerate an answer in place. **Edit as new** starts a new conversation instead. |
 | File upload | You can't upload files to the agent. Paste text or give a URL instead. |
-| File links | Links to files and images the agent created expire. Older files can show "No longer available". |
+| File links | Links to files and images the agent created expire. Older files can show "This file is no longer available." |
 | Share links | Only people signed in to WordLift can open a share link. |
-| Older conversations | Conversations from agent.wordlift.io are not imported. Open them from **Older conversations**. |
+| Older conversations | Conversations from agent.wordlift.io are not imported. See [Manage conversations](./use-the-agent.md#manage-conversations). |
 | Language | Some analyses of texts and queries don't support Chinese. |
 | Accuracy | The agent can make mistakes. Check important numbers and claims. |
 
@@ -65,21 +64,19 @@ The dashboard doesn't connect Google Business Profile. Local SEO tools look up a
 
 | Message | What it means | What to do |
 | --- | --- | --- |
-| Agent WordLift isn't in your plan | The graph's plan doesn't include the agent. | Select **See plans** to upgrade. |
+| Agent WordLift isn't in your plan | The plan of the graph's account doesn't include the agent. | Select **See plans** to upgrade. |
 | You've reached your agent request limit | The monthly allowance is used up. | Wait for the reset date shown, or select **See plans**. |
 | Search Console isn't connected, so the agent can't see clicks, queries and rankings | No Search Console site is connected to the graph. | Select **Connect Search Console** and pick a site. |
 | Analytics isn't connected, so the agent can't see traffic and engagement | No Google Analytics property is connected to the graph. | Select **Connect Analytics** and pick a property. |
 | The agent needs your input | The agent paused to ask you something. | Select an option or type a reply. |
-| Waiting for the agent… | Your message is queued. | Wait, or select **Stop** to take it off the queue. |
-| Stopped by you | You stopped the run. | Select **Ask again** to send the question again. |
-| The agent took too long | The run reached the 10-minute limit. | Split the question into smaller ones, then select **Ask again**. |
-| The agent couldn't finish this answer. | The run failed. | Select **Ask again**. If it keeps failing, write to [support@wordlift.io](mailto:support@wordlift.io). |
+| Stopped by you | You stopped the run. | Select **Ask again** to put the question back in the box, then send it. |
+| Couldn't finish this answer. | The run failed, or it reached the 10-minute limit. | Select **Ask again** to put the question back in the box, then send it. For a long task, split it into smaller questions. If it keeps failing, write to [support@wordlift.io](mailto:support@wordlift.io). |
 | Reconnecting… | The connection dropped. The run goes on. | Wait: the answer continues where it was. |
 | Connection lost | The agent couldn't reconnect. | Select **Reconnect**. |
 | The agent isn't available right now | The agent can't be reached. | Select **Retry**, or try again later. |
 | Your session has expired | You were signed out. | Select **Sign in again**. |
-| You don't have access to the agent for this graph | Your account can't use the agent on this graph. | Pick another graph, or ask the graph's owner. |
+| You don't have access to the agent for this graph | Your account can't use the agent on this graph. | Ask an administrator of this graph for access, or pick another graph. |
 | This conversation isn't available for this graph | The conversation was deleted or belongs to another graph. | Select **New conversation**. |
-| This conversation no longer exists. | You tried to rename or delete a conversation that was already deleted. | No action needed. |
-| No longer available | The link to a file or image expired. | Ask the agent to create it again. |
+| This conversation no longer exists. | You tried to rename, delete, share or stop sharing a conversation that was already deleted. | No action needed. |
+| This file is no longer available. | The link to a file or image expired. | Ask the agent to create it again. |
 | This link no longer works. | A share link was turned off, or its conversation was deleted. | Ask the owner for a new link. |

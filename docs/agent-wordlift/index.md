@@ -20,7 +20,7 @@ For the full list, the data each capability needs, and the limits, see [Capabili
 
 ## Which plans include it
 
-Agent WordLift is included in paid WordLift plans. Starter plans don't include it: on a starter plan the agent shows "Agent WordLift isn't in your plan" with a link to the plans. Each plan comes with a monthly allowance of agent requests. See [WordLift pricing](https://wordlift.io/pricing/) for the plans and their allowances.
+Agent WordLift is included in paid WordLift plans. Starter plans don't include it, and the **Agent** menu item doesn't show on them. Each plan comes with a monthly allowance of agent requests. See [WordLift pricing](https://wordlift.io/pricing/) for the plans and their allowances.
 
 ## Where to use it
 
@@ -34,9 +34,7 @@ Agent WordLift is included in paid WordLift plans. Starter plans don't include i
 
 The dashboard is the place to start. The other surfaces are covered on the [Integrations](./integrations.md) page.
 
-:::note
-Conversations from the older agent at agent.wordlift.io are not moved to the dashboard. You can still open them from **Older conversations** at the bottom of the conversation list.
-:::
+Used the older agent at agent.wordlift.io? Its conversations stay there: see [Manage conversations](./use-the-agent.md#manage-conversations).
 
 ## Learn more
 

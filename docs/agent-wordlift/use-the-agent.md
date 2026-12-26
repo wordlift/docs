@@ -18,12 +18,12 @@ For tested prompts, see the [Prompt Library](./prompt-reference.md).
 
 ## Manage conversations
 
-Your conversations are listed on the left of the agent, grouped by date. Each conversation belongs to the graph it was started on: switch graph and you see that graph's conversations.
+Conversations are listed on the left of the agent, grouped by date. Each conversation belongs to the graph it was started on: switch graph and you see that graph's conversations. Other people who can open the same graph see them too.
 
 - **Start a conversation:** select **New conversation**. A conversation is saved when you send its first message.
 - **Find a conversation:** type in **Search conversations**.
 - **Rename a conversation:** open the conversation's options menu, select **Rename**, type a name (1 to 200 characters) and press **Enter**. Press **Esc** to cancel.
-- **Delete a conversation:** open the conversation's options menu, select **Delete** and confirm. Deleting also stops any run still going and turns off its share link. You can't undo it.
+- **Delete a conversation:** open the conversation's options menu, select **Delete** and confirm. You can't undo it. For what is deleted, see [Saved conversations](./data-privacy-and-security.md#saved-conversations).
 
 On a narrow screen the list is hidden: select **Conversations** to open it.
 
@@ -81,7 +81,7 @@ The question is never sent on its own: edit it if you like, then press **Enter**
 - **Files:** a file the agent creates, such as a report, shows as a card with its type and size. Select it to download.
 - **Copy an answer:** select **Copy** under the answer.
 
-Links to files expire after a while. In an older conversation a file can show "No longer available": ask the agent to create it again.
+Links to files expire after a while. In an older conversation a file can show "This file is no longer available.": ask the agent to create it again.
 
 ## Share a conversation
 
@@ -91,11 +91,9 @@ Sharing creates a read-only link to a conversation.
 2. Select **Create and copy link**. The link is copied to your clipboard.
 3. Send the link to the people who need it.
 
-Anyone signed in to WordLift who has the link can read the conversation, also people outside your organization. They see the conversation as it is when they open the link, including messages you add later. They can't send messages or rate answers.
+To stop sharing, open **Share** again and select **Stop sharing**.
 
-To stop sharing, open **Share** again and select **Stop sharing**. The link stops working at once. Deleting the conversation also stops sharing it.
-
-For what a shared link shows and who can open it, see [Data privacy and security](./data-privacy-and-security.md#share-links).
+Anyone signed in to WordLift who has the link can read the conversation. For what they see and when the link stops working, see [Share links](./data-privacy-and-security.md#share-links).
 
 ## Rate an answer
 
@@ -105,10 +103,10 @@ Ratings help WordLift improve the agent.
 
 ## Check your usage
 
-Each plan comes with a monthly allowance of agent requests. Your usage shows at the top of the agent (in the side panel, under **⋯**), for example "50 of 75 requests · resets 1 Jan".
+Each plan comes with a monthly allowance of agent requests. Your usage shows at the top of the agent (in the side panel, under **⋯**), as a meter. Select it to see the details, for example "50 of 75 requests · resets 1 Jan, 01:00".
 
 When you reach the limit, the agent shows "You've reached your agent request limit" with the date it resets and a link to the plans. You can still read your conversations until then. See [Capabilities and limits](./capabilities-and-limits.md#limits).
 
 ## Data Privacy switch
 
-The **Data Privacy** switch at the top of the agent (in the side panel, under **⋯**) asks the agent to try to anonymize personal data in each message before reading it. For what it does and doesn't cover, see [Data privacy and security](./data-privacy-and-security.md#data-privacy-switch).
+The **Data Privacy** switch at the top of the agent (in the side panel, under **⋯**) is on by default. It asks the agent to try to anonymize personal data in each message before reading it. For what it does and doesn't cover, see [Data privacy and security](./data-privacy-and-security.md#data-privacy-switch).

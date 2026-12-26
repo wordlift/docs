@@ -37,7 +37,7 @@ Your usage of agent requests shows at the top of the agent. For the limits, see 
 
 ## Where are my conversations from agent.wordlift.io?
 
-They stay on agent.wordlift.io and are not copied to the dashboard. Select **Older conversations** at the bottom of the agent's conversation list to open them there.
+They stay on agent.wordlift.io. See [Manage conversations](./use-the-agent.md#manage-conversations).
 
 ## How do I import the output into a Google Doc?
 
