@@ -10,7 +10,7 @@ import TabItem from '@theme/TabItem';
 import ThemedImage from '@theme/ThemedImage';
 
 :::info Version Notice
-Latest Release: 3.20.27 (November 2026) — Removed the Content Generation guides and API reference: the Content Generation service is retired.
+Latest Release: 3.20.28 (December 2026) — Monitor: ask your AI assistant which pages have a problem, what is wrong with a page and where to fix it.
 :::
 
 # 👋 Welcome to WordLift
