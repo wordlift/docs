@@ -2,7 +2,7 @@
 title: Inspect URL results
 description: Use the Monitor URLs tab to find failing pages and see each page's expectation results, detected entities, page metadata and JSON-LD differences.
 sidebar_position: 3
-last_updated: 2026-10-26
+last_updated: 2026-12-29
 ---
 
 # Inspect URL results
@@ -58,5 +58,6 @@ Monitor reports issues but doesn't fix them. Use the findings to update your tem
 ## Next steps
 
 - [Read Monitor status](./read-monitor-status.md) to see how a fix changes your scores.
+- [Ask your AI assistant about one page](./ask-your-ai-assistant.md#ask-about-one-page) to get its problems, and where to fix them, in plain language.
 - [Monitoring API Guide](../developer-resources/monitoring.md) to read the same results for a URL from your own code.
 - To add or remove pages from the list, contact your WordLift account team.

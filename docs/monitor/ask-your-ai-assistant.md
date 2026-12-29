@@ -1,15 +1,15 @@
 ---
 title: Ask your AI assistant about Monitor
-description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, from AI readiness opportunities to the rules a segment fails, decide what to fix first, and create or change segments and expectations in plain language.
+description: Ask your AI assistant about your Monitor results through the WordLift MCP Server, from AI readiness opportunities to the pages that fail and where to fix them, decide what to fix first, and create or change segments and expectations in plain language.
 sidebar_position: 4
-last_updated: 2026-12-24
+last_updated: 2026-12-29
 ---
 
 # Ask your AI assistant about Monitor
 
-Ask your AI assistant about your Monitor results instead of reading them in the dashboard. Assistants such as Claude and ChatGPT connect through the WordLift Model Context Protocol (MCP) Server. They read the same AI readiness, bot readiness and semantic data quality results you see in **Monitor** > **Status**, and answer in plain language.
+Ask your AI assistant about your Monitor results instead of reading them in the dashboard. Assistants such as Claude and ChatGPT connect through the WordLift Model Context Protocol (MCP) Server. They read the same AI readiness, bot readiness and semantic data quality results you see in **Monitor** > **Status**, and the page results you see in **Monitor** > **URLs**, and answer in plain language.
 
-Use it to get a quick summary of your site, compare segments, decide which fixes to make first, or create and change your segments and expectations.
+Use it to get a quick summary of your site, compare segments, find the pages that have a problem, decide which fixes to make first, or create and change your segments and expectations.
 
 ## Prerequisites
 
@@ -66,7 +66,43 @@ Ask about one segment by its name to see which rules hold it back and on how man
 
 Name the segment as it appears in the dashboard, in any case: you don't need its ID. Monitor never answers about a segment with a similar name instead: if no segment has the name you give, the assistant suggests the closest names, or lists your segments.
 
-To see which rules a single page fails, open the segment's pages in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
+To see which pages are behind these numbers, ask for them (see [Find the pages that have a problem](#find-the-pages-that-have-a-problem)).
+
+## Find the pages that have a problem
+
+Ask which pages are behind a number in the report, instead of filtering the list in **Monitor** > **URLs**.
+
+1. Ask, for example:
+   - "Which pages have no title?"
+   - "Which pages of the Blog segment have structured data errors?"
+   - "Which are my slowest pages?"
+   - "Which pages under /products have a failing check?"
+   - "Which pages are in no segment?"
+2. Read the answer. The assistant says how many pages match and lists the first ones, at most 10 at a time. For each page, it can tell you the status, the checks that fail or warn, and how many required and recommended rules the page passes or fails.
+3. Ask "Show me the others" to get the next pages.
+
+A page's status comes from its checks alone, so a page can be OK and still fail an expectation. Ask for the pages with the lowest expectation score to find those.
+
+## Ask about one page
+
+Ask about a page by its full URL to see what is wrong with it and where to fix it.
+
+1. Ask, for example:
+   - "What is wrong with https://example.com/blog/my-post?"
+   - "Which rules does this page fail?"
+   - "Which structured data errors does this page have, and where do I fix them?"
+   - "Which resources are broken on this page?"
+2. Read the answer. The assistant gives the result of each check on the page, the rules the page fails, its structured data errors and the resources that failed to load.
+
+For each structured data error, the assistant tells you where to fix it:
+
+- **On your website.** The error is in your site's own markup, for example from your theme, a plugin or a custom integration.
+- **In the WordLift platform.** WordLift provides that data: fix it on the entity in WordLift.
+- **Not determined.** Monitor couldn't tell where the data comes from.
+
+On a page with many errors, the assistant sees the first ones and the total. Recommended properties that are missing are optional enhancements, not errors: they don't affect the check or the score.
+
+The answer covers only pages that are already monitored, as they were at the last check. For the entities found on the page and the JSON-LD differences, open the page in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
 
 ## Decide what to fix first
 
@@ -133,8 +169,9 @@ A typical conversation moves from the whole site to one segment, then to a chang
 
 1. "How is my website doing?" The assistant summarizes AI readiness, bot readiness and semantic data quality, and names the segment with the lowest score, for example Blog.
 2. "Why does Blog score so low?" The assistant lists the Blog rules that fail, for example that 40 of 50 posts lack `author.name`.
-3. "Blog posts must have a BlogPosting with author.name." The assistant creates the expectation, or reuses it if it already exists, and reports it as Monitor saved it.
-4. "When will I see the effect?" After the next run: until then, the results still reflect the previous rules.
+3. "Which Blog pages should I look at first?" The assistant lists the pages that meet the fewest rules. Ask about one of them to see the rules it fails.
+4. "Blog posts must have a BlogPosting with author.name." The assistant creates the expectation, or reuses it if it already exists, and reports it as Monitor saved it.
+5. "When will I see the effect?" After the next run: until then, the results still reflect the previous rules.
 
 Ask the assistant to turn the conversation into a task list for your team at any point.
 
@@ -147,7 +184,7 @@ You have a plain-language summary of your Monitor results and a ranked list of t
 - **AI readiness.** The assistant sees the 6 site-wide checks grouped into Reach, Understand and Act, with the same states as the dashboard. It names the AI crawlers your crawl rules block, and, like the dashboard, it treats a blocked crawler as your policy, not a failure.
 - **Bot readiness and semantic data quality.** The assistant sees the results by check and by segment, and for a segment, how many of its pages pass or fail each rule.
 - **Segments and expectations.** The assistant can create, change and delete both (see [Create and change segments](#create-and-change-segments) and [Create and change expectations](#create-and-change-expectations)).
-- **Segment-level results, not page-level detail.** To see which rules a single page fails, open it in the dashboard (see [Inspect URL results](./inspect-url-results.md)).
+- **Pages.** The assistant can find the monitored pages that have a problem and explain one page (see [Find the pages that have a problem](#find-the-pages-that-have-a-problem) and [Ask about one page](#ask-about-one-page)). It sees the latest check of each page, not its history.
 
 ## Next steps
 
